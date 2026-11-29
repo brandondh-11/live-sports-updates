@@ -1,11 +1,13 @@
 {
-  "versionName": "1.2.236",
-  "versionCode": 239,
-  "build": "codex-local-v1.2.236-android",
+  "versionName": "1.2.237",
+  "versionCode": 240,
+  "build": "codex-local-v1.2.237-android",
   "notes": [
-    "Fix D-pad navigation and Back in the TV reminder amount picker."
+    "Show reminder permission status and explanations in Settings.",
+    "Send a test game reminder and improve Android settings links.",
+    "Give Settings submenus a consistent design."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.236/Live-Sports-1.2.236.apk",
-  "sha256": "1cf6a6ec8cdef2c0782dbf92b03c665352fcb3cf459cdc023a2d05ff153226b1",
-  "bytes": 10587578
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.237/Live-Sports-1.2.237.apk",
+  "sha256": "9fed32fa4cbae58647f985d36e2f0107d9960aeec455475778a0917870f16425",
+  "bytes": 10591674
 }
