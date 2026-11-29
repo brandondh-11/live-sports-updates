@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.230",
-  "versionCode": 233,
-  "build": "codex-local-v1.2.230-android",
+  "versionName": "1.2.231",
+  "versionCode": 234,
+  "build": "codex-local-v1.2.231-android",
   "notes": [
-    "Update the splash screen with a swiveling TV antenna and mint-green signal lock."
+    "Keep the 24/7 NFL Network channel at the top of the schedule."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.230/Live-Sports-1.2.230.apk",
-  "sha256": "2fe051f4d0b54bf67b05b2e44fc541eee397b5ad35858004ee6d6dbee3fc0f84",
-  "bytes": 10526138
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.231/Live-Sports-1.2.231.apk",
+  "sha256": "1dcba49e77c5c4646a737169e185cadf2584a5f613c81052e52742ce84d4c79f",
+  "bytes": 10530234
 }
