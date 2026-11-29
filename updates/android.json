@@ -1,13 +1,13 @@
 {
-  "versionName": "1.2.237",
-  "versionCode": 240,
-  "build": "codex-local-v1.2.237-android",
+  "versionName": "1.2.238",
+  "versionCode": 241,
+  "build": "codex-local-v1.2.238-android",
   "notes": [
-    "Show reminder permission status and explanations in Settings.",
-    "Send a test game reminder and improve Android settings links.",
-    "Give Settings submenus a consistent design."
+    "Show Settings sections and reminder controls directly.",
+    "Move Score refresh to Display and the version to About.",
+    "Add FLY EAGLES FLY to About."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.237/Live-Sports-1.2.237.apk",
-  "sha256": "9fed32fa4cbae58647f985d36e2f0107d9960aeec455475778a0917870f16425",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.238/Live-Sports-1.2.238.apk",
+  "sha256": "716472642b18d04003c0a647dfafe4cd86fae55937c21b7a7d8eead3eb49f5b3",
   "bytes": 10591674
 }
