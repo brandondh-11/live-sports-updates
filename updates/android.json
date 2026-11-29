@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.232",
-  "versionCode": 235,
-  "build": "codex-local-v1.2.232-android",
+  "versionName": "1.2.233",
+  "versionCode": 236,
+  "build": "codex-local-v1.2.233-android",
   "notes": [
-    "Show team records under team names in the TV schedule."
+    "Use the stadium-lights icon on the Android TV home-screen tile."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.232/Live-Sports-1.2.232.apk",
-  "sha256": "40e21df15eee1155c636fb074cfa406221cba58269a0e4cc23b795ad80d4da46",
-  "bytes": 10530234
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.233/Live-Sports-1.2.233.apk",
+  "sha256": "5acc994a6f30ce76903188d335089311e2b5d5781862b4d387408117af597064",
+  "bytes": 10591674
 }
