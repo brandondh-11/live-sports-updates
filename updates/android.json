@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.231",
-  "versionCode": 234,
-  "build": "codex-local-v1.2.231-android",
+  "versionName": "1.2.232",
+  "versionCode": 235,
+  "build": "codex-local-v1.2.232-android",
   "notes": [
-    "Keep the 24/7 NFL Network channel at the top of the schedule."
+    "Show team records under team names in the TV schedule."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.231/Live-Sports-1.2.231.apk",
-  "sha256": "1dcba49e77c5c4646a737169e185cadf2584a5f613c81052e52742ce84d4c79f",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.232/Live-Sports-1.2.232.apk",
+  "sha256": "40e21df15eee1155c636fb074cfa406221cba58269a0e4cc23b795ad80d4da46",
   "bytes": 10530234
 }
