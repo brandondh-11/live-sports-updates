@@ -1,13 +1,11 @@
 {
-  "versionName": "1.2.235",
-  "versionCode": 238,
-  "build": "codex-local-v1.2.235-android",
+  "versionName": "1.2.236",
+  "versionCode": 239,
+  "build": "codex-local-v1.2.236-android",
   "notes": [
-    "Open search and settings with less work on the first click.",
-    "Make TV search navigation faster and improve short landscape menu layouts.",
-    "Reduce background work and keep TV Back inside the current menu."
+    "Fix D-pad navigation and Back in the TV reminder amount picker."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.235/Live-Sports-1.2.235.apk",
-  "sha256": "017ad67c3a432c4cecd456d14059d783727784185ae42b9578ad464a7a3ec721",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.236/Live-Sports-1.2.236.apk",
+  "sha256": "1cf6a6ec8cdef2c0782dbf92b03c665352fcb3cf459cdc023a2d05ff153226b1",
   "bytes": 10587578
 }
