@@ -1,11 +1,12 @@
 {
-  "versionName": "1.2.233",
-  "versionCode": 236,
-  "build": "codex-local-v1.2.233-android",
+  "versionName": "1.2.234",
+  "versionCode": 237,
+  "build": "codex-local-v1.2.234-android",
   "notes": [
-    "Use the stadium-lights icon on the Android TV home-screen tile."
+    "Fix Left and Right navigation in the TV reminder menu.",
+    "Choose Minutes, Hours, or Days for game reminders."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.233/Live-Sports-1.2.233.apk",
-  "sha256": "5acc994a6f30ce76903188d335089311e2b5d5781862b4d387408117af597064",
-  "bytes": 10591674
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.234/Live-Sports-1.2.234.apk",
+  "sha256": "afa369df7c04e65bb71d6bcd4b5b4b1f6b6d0a5f594c8f3bc33e8448f5c837e5",
+  "bytes": 10587578
 }
