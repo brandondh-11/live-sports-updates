@@ -1,12 +1,12 @@
 {
-  "versionName": "1.2.239",
-  "versionCode": 242,
-  "build": "codex-local-v1.2.239-android",
+  "versionName": "1.2.240",
+  "versionCode": 243,
+  "build": "codex-local-v1.2.240-android",
   "notes": [
-    "Show a visible result for test reminders.",
-    "Open the playback log directly and tighten Settings spacing."
+    "Make the Settings close button reachable from About on TV.",
+    "Keep the TV week selector centered inside the top banner."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.239/Live-Sports-1.2.239.apk",
-  "sha256": "f4d8ba82380ea11c1834b684470ede3dd83fdffc05f415c9d3f45c804e9c91d8",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.240/Live-Sports-1.2.240.apk",
+  "sha256": "0a556492db39f9e65958de8166f11d7636d0eae63d0f3247cafc8c98a7bac7f9",
   "bytes": 10595770
 }
