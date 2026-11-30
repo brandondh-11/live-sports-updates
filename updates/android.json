@@ -1,12 +1,12 @@
 {
-  "versionName": "1.2.240",
-  "versionCode": 243,
-  "build": "codex-local-v1.2.240-android",
+  "versionName": "1.2.241",
+  "versionCode": 244,
+  "build": "codex-local-v1.2.241-android",
   "notes": [
-    "Make the Settings close button reachable from About on TV.",
-    "Keep the TV week selector centered inside the top banner."
+    "Refresh saved game reminders every time Settings opens.",
+    "Show a clear message if a reminder could not be saved."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.240/Live-Sports-1.2.240.apk",
-  "sha256": "0a556492db39f9e65958de8166f11d7636d0eae63d0f3247cafc8c98a7bac7f9",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.241/Live-Sports-1.2.241.apk",
+  "sha256": "40d96eaed61496d1807b905e83a1a8a4d2e1be0e66491381166883a71d216481",
   "bytes": 10595770
 }
