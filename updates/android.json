@@ -1,12 +1,11 @@
 {
-  "versionName": "1.2.241",
-  "versionCode": 244,
-  "build": "codex-local-v1.2.241-android",
+  "versionName": "1.2.242",
+  "versionCode": 245,
+  "build": "codex-local-v1.2.242-android",
   "notes": [
-    "Refresh saved game reminders every time Settings opens.",
-    "Show a clear message if a reminder could not be saved."
+    "Remove WWE NXT from the guide and stop its weekly schedule lookups."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.241/Live-Sports-1.2.241.apk",
-  "sha256": "40d96eaed61496d1807b905e83a1a8a4d2e1be0e66491381166883a71d216481",
-  "bytes": 10595770
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.242/Live-Sports-1.2.242.apk",
+  "sha256": "7b0ca7bc8906d7b9b89edda079345905d822fcfd969afb292d2635bf50dc3703",
+  "bytes": 10591674
 }
