@@ -1,11 +1,14 @@
 {
-  "versionName": "1.2.243",
-  "versionCode": 246,
-  "build": "codex-local-v1.2.243-android",
+  "versionName": "1.2.244",
+  "versionCode": 247,
+  "build": "codex-local-v1.2.244-android",
   "notes": [
-    "TV game reminders open with OK selected. Use the remote to dismiss the reminder or view the game."
+    "Fix remote navigation in TV settings and playback reports.",
+    "Speed up guide rendering, reduce splash animation work, and handle incomplete scores and schedules.",
+    "Keep stream choices and update prompts usable during retries.",
+    "Fix narrow-screen card layouts and saved reminder removal."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.243/Live-Sports-1.2.243.apk",
-  "sha256": "4088fe015dd6616ee7d3d9b8558033aaed6d1a003b928647e28b586dae015a29",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.244/Live-Sports-1.2.244.apk",
+  "sha256": "7db7f7787a163b40b9415040bacc2752c068a7521f11051080dc230114eafc9d",
   "bytes": 10595770
 }
