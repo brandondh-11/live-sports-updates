@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.242",
-  "versionCode": 245,
-  "build": "codex-local-v1.2.242-android",
+  "versionName": "1.2.243",
+  "versionCode": 246,
+  "build": "codex-local-v1.2.243-android",
   "notes": [
-    "Remove WWE NXT from the guide and stop its weekly schedule lookups."
+    "TV game reminders open with OK selected. Use the remote to dismiss the reminder or view the game."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.242/Live-Sports-1.2.242.apk",
-  "sha256": "7b0ca7bc8906d7b9b89edda079345905d822fcfd969afb292d2635bf50dc3703",
-  "bytes": 10591674
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.243/Live-Sports-1.2.243.apk",
+  "sha256": "4088fe015dd6616ee7d3d9b8558033aaed6d1a003b928647e28b586dae015a29",
+  "bytes": 10595770
 }
