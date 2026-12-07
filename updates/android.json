@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.247",
-  "versionCode": 250,
-  "build": "codex-local-v1.2.247-android",
+  "versionName": "1.2.248",
+  "versionCode": 251,
+  "build": "codex-local-v1.2.248-android",
   "notes": [
-    "Match the ESPN and NFL Network LIVE badges to the live game cards."
+    "Align show, PPV, and channel details with the game LIVE badge on TVs, tablets, and unfolded phones."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.247/Live-Sports-1.2.247.apk",
-  "sha256": "e84ddd27425d38b780573776a0dac7fcb060b1ff1c663461fd28e5219daa195c",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.248/Live-Sports-1.2.248.apk",
+  "sha256": "6bb10158f1c14e608a161e4230aec3281d4c716cd02cd2dfa3ee6329e2881159",
   "bytes": 10595770
 }
