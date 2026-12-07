@@ -1,13 +1,12 @@
 {
-  "versionName": "1.2.249",
-  "versionCode": 252,
-  "build": "codex-local-v1.2.249-android",
+  "versionName": "1.2.250",
+  "versionCode": 253,
+  "build": "codex-local-v1.2.250-android",
   "notes": [
-    "Check the installed version, latest release and last check in Settings → About.",
-    "Reconnect stalled multiview games independently and retry a failed tile.",
-    "Highlight the leading live score in blue and remove the top Refresh button."
+    "Show the current ESPN and NFL Network programs under LIVE.",
+    "Use the NFL Network player from the NFL directory, with NFLBox as backup."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.249/Live-Sports-1.2.249.apk",
-  "sha256": "c7fb7e641c3208462c757f587ce2d53d91f01a8a176d1c211e98da1f640c5873",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.250/Live-Sports-1.2.250.apk",
+  "sha256": "04875deba667c5ed9cc7b563be6281a7c11de3ded256029264a1f2879b5a93ee",
   "bytes": 10599866
 }
