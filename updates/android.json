@@ -1,11 +1,13 @@
 {
-  "versionName": "1.2.248",
-  "versionCode": 251,
-  "build": "codex-local-v1.2.248-android",
+  "versionName": "1.2.249",
+  "versionCode": 252,
+  "build": "codex-local-v1.2.249-android",
   "notes": [
-    "Align show, PPV, and channel details with the game LIVE badge on TVs, tablets, and unfolded phones."
+    "Check the installed version, latest release and last check in Settings → About.",
+    "Reconnect stalled multiview games independently and retry a failed tile.",
+    "Highlight the leading live score in blue and remove the top Refresh button."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.248/Live-Sports-1.2.248.apk",
-  "sha256": "6bb10158f1c14e608a161e4230aec3281d4c716cd02cd2dfa3ee6329e2881159",
-  "bytes": 10595770
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.249/Live-Sports-1.2.249.apk",
+  "sha256": "c7fb7e641c3208462c757f587ce2d53d91f01a8a176d1c211e98da1f640c5873",
+  "bytes": 10599866
 }
