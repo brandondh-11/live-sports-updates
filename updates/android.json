@@ -1,12 +1,11 @@
 {
-  "versionName": "1.2.246",
-  "versionCode": 249,
-  "build": "codex-local-v1.2.246-android",
+  "versionName": "1.2.247",
+  "versionCode": 250,
+  "build": "codex-local-v1.2.247-android",
   "notes": [
-    "Show the ESPN logo while its player starts.",
-    "Fit the schedule focus ring to the edges of game and channel cards."
+    "Match the ESPN and NFL Network LIVE badges to the live game cards."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.246/Live-Sports-1.2.246.apk",
-  "sha256": "e621414c420a2ec1cd9808f2b37aa5425d417288737831f818764379389dd912",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.247/Live-Sports-1.2.247.apk",
+  "sha256": "e84ddd27425d38b780573776a0dac7fcb060b1ff1c663461fd28e5219daa195c",
   "bytes": 10595770
 }
