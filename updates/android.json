@@ -1,14 +1,11 @@
 {
-  "versionName": "1.2.244",
-  "versionCode": 247,
-  "build": "codex-local-v1.2.244-android",
+  "versionName": "1.2.245",
+  "versionCode": 248,
+  "build": "codex-local-v1.2.245-android",
   "notes": [
-    "Fix remote navigation in TV settings and playback reports.",
-    "Speed up guide rendering, reduce splash animation work, and handle incomplete scores and schedules.",
-    "Keep stream choices and update prompts usable during retries.",
-    "Fix narrow-screen card layouts and saved reminder removal."
+    "Pin ESPN first in the 24/7 guide, ahead of NFL Network."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.244/Live-Sports-1.2.244.apk",
-  "sha256": "7db7f7787a163b40b9415040bacc2752c068a7521f11051080dc230114eafc9d",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.245/Live-Sports-1.2.245.apk",
+  "sha256": "6b95a324e5140e34d70d72090eaf8ee9b57089bfa0d87b1bb46577a735be3775",
   "bytes": 10595770
 }
