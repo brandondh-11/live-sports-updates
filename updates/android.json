@@ -1,11 +1,12 @@
 {
-  "versionName": "1.2.245",
-  "versionCode": 248,
-  "build": "codex-local-v1.2.245-android",
+  "versionName": "1.2.246",
+  "versionCode": 249,
+  "build": "codex-local-v1.2.246-android",
   "notes": [
-    "Pin ESPN first in the 24/7 guide, ahead of NFL Network."
+    "Show the ESPN logo while its player starts.",
+    "Fit the schedule focus ring to the edges of game and channel cards."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.245/Live-Sports-1.2.245.apk",
-  "sha256": "6b95a324e5140e34d70d72090eaf8ee9b57089bfa0d87b1bb46577a735be3775",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.246/Live-Sports-1.2.246.apk",
+  "sha256": "e621414c420a2ec1cd9808f2b37aa5425d417288737831f818764379389dd912",
   "bytes": 10595770
 }
