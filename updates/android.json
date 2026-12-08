@@ -1,12 +1,12 @@
 {
-  "versionName": "1.2.259",
-  "versionCode": 262,
-  "build": "codex-local-v1.2.259-android",
+  "versionName": "1.2.260",
+  "versionCode": 263,
+  "build": "codex-local-v1.2.260-android",
   "notes": [
-    "Read the installed Android version directly from the package manager to stop repeat update prompts after installation.",
-    "Give the first show or game TV remote focus when the schedule opens, and keep focus steady once you start browsing."
+    "Give the first live TV card focus and keep it focused when Android hands control from the splash screen to the schedule.",
+    "Stop automatic startup focus as soon as the viewer navigates."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.259/Live-Sports-1.2.259.apk",
-  "sha256": "90b15f2b719b12ae996380115cf17608687c7ce0d6b9d31941a343e91b8e66ac",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.260/Live-Sports-1.2.260.apk",
+  "sha256": "fb0e6d34b123f6fba0a240ea26a67ec78be5672f68d72685ad283a6949c83538",
   "bytes": 12820115
 }
