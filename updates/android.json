@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.253",
-  "versionCode": 256,
-  "build": "codex-local-v1.2.253-android",
+  "versionName": "1.2.254",
+  "versionCode": 257,
+  "build": "codex-local-v1.2.254-android",
   "notes": [
-    "Fix a crash before the Game On splash screen on Android phones, tablets, and TV."
+    "Keep the Game On splash artwork in one position as the animation starts."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.253/Live-Sports-1.2.253.apk",
-  "sha256": "b7379bc718a881305b5efb551688d93419d6b651977fc2b90d05e74f96a3fb01",
-  "bytes": 10956820
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.254/Live-Sports-1.2.254.apk",
+  "sha256": "31896d675c2ddd8f544f3e8c68cd83d73093ddd126293a0323c79d97b10a7382",
+  "bytes": 10599827
 }
