@@ -1,13 +1,14 @@
 {
-  "versionName": "1.2.261",
-  "versionCode": 264,
-  "build": "codex-local-v1.2.261-android",
+  "versionName": "1.2.262",
+  "versionCode": 265,
+  "build": "codex-local-v1.2.262-android",
   "notes": [
-    "Render the TV launch poster, Game On title, television logo and motion in 3840 \u00d7 2160.",
-    "Use 1080p animation on TV devices that expose a smaller UI buffer.",
-    "Keep TV schedule controls, focus rings and menus readable on UHD-sized viewports."
+    "Recover when a stream buffers without starting or the app returns during player startup.",
+    "Pause playback recovery in the background and clear the buffering notice when video advances.",
+    "Open the guide once a live card is ready, and combine simultaneous schedule refreshes.",
+    "Keep the selected schedule day and browsing position when returning on phones and tablets."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.261/Live-Sports-1.2.261.apk",
-  "sha256": "c5a6b67888cc5d3968617be98d5632ac5dd3d432777c4320c5d77a125c47fc2a",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.262/Live-Sports-1.2.262.apk",
+  "sha256": "0781920a2aa80603ebe99d015045b016570c00638a9e261f564fdd587bffa205",
   "bytes": 23785186
 }
