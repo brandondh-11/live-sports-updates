@@ -1,11 +1,12 @@
 {
-  "versionName": "1.2.255",
-  "versionCode": 258,
-  "build": "codex-local-v1.2.255-android",
+  "versionName": "1.2.256",
+  "versionCode": 259,
+  "build": "codex-local-v1.2.256-android",
   "notes": [
-    "On TV, open on the stadium and show the complete Game On artwork together, without the separate play triangle."
+    "On TV, show the complete Game On scene from the first app frame and animate it while the guide loads.",
+    "Use one transition when exiting Live Sports with the remote."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.255/Live-Sports-1.2.255.apk",
-  "sha256": "ed10cbc94c7c0bff887a71c1a846b0e97e7783e21ad57b1042a376136b7e7285",
-  "bytes": 10673725
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.256/Live-Sports-1.2.256.apk",
+  "sha256": "4785a6056c7750fddd9a87b693b5110735486c72ed1ffdecb0d13a2b7ea95f33",
+  "bytes": 12820115
 }
