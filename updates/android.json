@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.254",
-  "versionCode": 257,
-  "build": "codex-local-v1.2.254-android",
+  "versionName": "1.2.255",
+  "versionCode": 258,
+  "build": "codex-local-v1.2.255-android",
   "notes": [
-    "Keep the Game On splash artwork in one position as the animation starts."
+    "On TV, open on the stadium and show the complete Game On artwork together, without the separate play triangle."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.254/Live-Sports-1.2.254.apk",
-  "sha256": "31896d675c2ddd8f544f3e8c68cd83d73093ddd126293a0323c79d97b10a7382",
-  "bytes": 10599827
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.255/Live-Sports-1.2.255.apk",
+  "sha256": "ed10cbc94c7c0bff887a71c1a846b0e97e7783e21ad57b1042a376136b7e7285",
+  "bytes": 10673725
 }
