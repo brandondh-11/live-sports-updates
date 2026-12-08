@@ -1,13 +1,12 @@
 {
-  "versionName": "1.2.258",
-  "versionCode": 261,
-  "build": "codex-local-v1.2.258-android",
+  "versionName": "1.2.259",
+  "versionCode": 262,
+  "build": "codex-local-v1.2.259-android",
   "notes": [
-    "Set TV schedule focus before the splash ends and hold the same card during live updates.",
-    "Keep the selected date, scroll position and remote focus when returning to the TV app.",
-    "Apply deferred schedule refreshes after dialogs close and decode team logos asynchronously."
+    "Read the installed Android version directly from the package manager to stop repeat update prompts after installation.",
+    "Give the first show or game TV remote focus when the schedule opens, and keep focus steady once you start browsing."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.258/Live-Sports-1.2.258.apk",
-  "sha256": "a5449db34e11a3dd3178b250d60b41654696740cb3ed292c63a72e72cf3e0e04",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.259/Live-Sports-1.2.259.apk",
+  "sha256": "90b15f2b719b12ae996380115cf17608687c7ce0d6b9d31941a343e91b8e66ac",
   "bytes": 12820115
 }
