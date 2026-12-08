@@ -1,12 +1,11 @@
 {
-  "versionName": "1.2.252",
-  "versionCode": 255,
-  "build": "codex-local-v1.2.252-android",
+  "versionName": "1.2.253",
+  "versionCode": 256,
+  "build": "codex-local-v1.2.253-android",
   "notes": [
-    "Check the current release directly and retry failed update checks automatically.",
-    "Show the update prompt after startup when a newer version is ready."
+    "Fix a crash before the Game On splash screen on Android phones, tablets, and TV."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.252/Live-Sports-1.2.252.apk",
-  "sha256": "2b220bc794d74f8d6328e89dd6f261ed302e709e3e5245fec97b80960e4d2512",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.253/Live-Sports-1.2.253.apk",
+  "sha256": "b7379bc718a881305b5efb551688d93419d6b651977fc2b90d05e74f96a3fb01",
   "bytes": 10956820
 }
