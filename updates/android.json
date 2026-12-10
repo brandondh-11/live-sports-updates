@@ -1,13 +1,11 @@
 {
-  "versionName": "1.2.263",
-  "versionCode": 266,
-  "build": "codex-local-v1.2.263-android",
+  "versionName": "1.2.264",
+  "versionCode": 267,
+  "build": "codex-local-v1.2.264-android",
   "notes": [
-    "Show Game Starting, Starting Show or Starting Fights under the logo, including in Multi View and on retry.",
-    "Start playlist requests sooner in five- and six-pane Multi View.",
-    "Show playing video sooner by checking for the first frame immediately."
+    "Use the same dark green LIVE badge as ESPN and NFL Network for every game, show and fight on phones, tablets and TV."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.263/Live-Sports-1.2.263.apk",
-  "sha256": "d36246fea35ababb63a192c4f37e11072f2ab9bd889f90c6bf4fd5dc292b7cd6",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.264/Live-Sports-1.2.264.apk",
+  "sha256": "faedf8842f768c958aa132f103c2341b0ca2422b10d21630942bbd51ef13eae5",
   "bytes": 23785186
 }
