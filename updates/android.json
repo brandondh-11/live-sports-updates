@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.264",
-  "versionCode": 267,
-  "build": "codex-local-v1.2.264-android",
+  "versionName": "1.2.265",
+  "versionCode": 268,
+  "build": "codex-local-v1.2.265-android",
   "notes": [
-    "Use the same dark green LIVE badge as ESPN and NFL Network for every game, show and fight on phones, tablets and TV."
+    "Keep upcoming games and shows in start-time order as the schedule refreshes. Earlier games now appear before later shows such as WWE SmackDown."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.264/Live-Sports-1.2.264.apk",
-  "sha256": "faedf8842f768c958aa132f103c2341b0ca2422b10d21630942bbd51ef13eae5",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.265/Live-Sports-1.2.265.apk",
+  "sha256": "d49272cd8560950f62c25e11435d9bac0dd12e8855b105708d3bf1dba56c2be6",
   "bytes": 23785186
 }
