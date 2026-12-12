@@ -1,12 +1,11 @@
 {
-  "versionName": "1.2.269",
-  "versionCode": 272,
-  "build": "codex-local-v1.2.269-android",
+  "versionName": "1.2.270",
+  "versionCode": 273,
+  "build": "codex-local-v1.2.270-android",
   "notes": [
-    "New four-second stadium opening with a 4K TV version and a dedicated portrait version.",
-    "Loads the schedule behind the animation and keeps the first live event focused on TV."
+    "New stadium icon with bright floodlights and a green field for Android, the TV launcher banner and the schedule header."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.269/Live-Sports-1.2.269.apk",
-  "sha256": "4314d8fad5e66696507fcbb041a1afa086f0c0e8c825495361aa1de3f800ec39",
-  "bytes": 53833705
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.270/Live-Sports-1.2.270.apk",
+  "sha256": "270e449a96dd4e38203be16f30aab896e3440fba658c086c730c941526670439",
+  "bytes": 57495529
 }
