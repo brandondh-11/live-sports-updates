@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.278",
-  "versionCode": 281,
-  "build": "codex-local-v1.2.278-android",
+  "versionName": "1.2.279",
+  "versionCode": 282,
+  "build": "codex-local-v1.2.279-android",
   "notes": [
-    "Finished shows now display \u201cShow Has Ended\u201d above the title. Completed games still display \u201cFinal\u201d."
+    "The guide now lists each WWE SmackDown episode once, including after the show ends. Gold playoff and championship cards display the winning score in blue."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.278/Live-Sports-1.2.278.apk",
-  "sha256": "e586eba22d3a24a95c7e5f8c729a5091b6db2428c712f93f28a35e0f0f73d6f0",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.279/Live-Sports-1.2.279.apk",
+  "sha256": "9c1873a7c1771b3def8702bd20f0f4920d285cd99a19e671a8369cdf8b9c032e",
   "bytes": 57487337
 }
