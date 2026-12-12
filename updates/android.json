@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.293",
-  "versionCode": 296,
-  "build": "codex-local-v1.2.293-android",
+  "versionName": "1.2.294",
+  "versionCode": 297,
+  "build": "codex-local-v1.2.294-android",
   "notes": [
-    "Schedule logos line up with the LIVE badge or event time on the first card in each section. Alignment adjusts for phone, tablet and TV layouts."
+    "Live UFC cards now show LIVE above the event name, such as UFC 335, without a second MMA label. League logos stay centered over the cards as event times and live status change."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.293/Live-Sports-1.2.293.apk",
-  "sha256": "0fbd44be1a97452c17632bc2ce7cef89dd4f67bb1d0d38178a0449c5e98171a2",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.294/Live-Sports-1.2.294.apk",
+  "sha256": "4d7f5b5ed17ccabfd41576178a9de24772ec24240d781c4c5c80f9da39054d9f",
   "bytes": 67458377
 }
