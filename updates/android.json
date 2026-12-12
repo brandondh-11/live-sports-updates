@@ -1,13 +1,13 @@
 {
-  "versionName": "1.2.271",
-  "versionCode": 274,
-  "build": "codex-local-v1.2.271-android",
+  "versionName": "1.2.272",
+  "versionCode": 275,
+  "build": "codex-local-v1.2.272-android",
   "notes": [
-    "New guide with separate Live now, Upcoming, Final and Channels views. Scores, possession, college rankings, playoff gold and compact reminder and Multi View buttons.",
-    "Redesigned My Teams, Multi View, Reminders, Search, Settings and player menus. Muted previews for compatible direct video streams.",
-    "Improved TV focus, splash handoff and 4K scaling. Multi View keeps the full broadcast visible."
+    "Tap a live game or channel once to start playback on phones and tablets. The + button still selects Multi View.",
+    "ESPN and NFL Network recover independently when video never starts. A missing channel playlist now moves to the next available source.",
+    "Full playoff and championship titles are centered above the clock, period and down on game cards."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.271/Live-Sports-1.2.271.apk",
-  "sha256": "22f05d9624503b3f1f1022c28687c3ac6f57525e2241406ccf13b1930102acb6",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.272/Live-Sports-1.2.272.apk",
+  "sha256": "c8f7ddaa53337b22e6cf004a16bb34528e756484b1524f09af30dd4813accae6",
   "bytes": 62292215
 }
