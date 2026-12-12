@@ -1,13 +1,13 @@
 {
-  "versionName": "1.2.285",
-  "versionCode": 288,
-  "build": "codex-local-v1.2.285-android",
+  "versionName": "1.2.286",
+  "versionCode": 289,
+  "build": "codex-local-v1.2.286-android",
   "notes": [
-    "ESPN and NFL Network now show program progress, minutes left and what’s on next when listings are available.",
-    "Wrestling, boxing and MMA get matching cards with promotion colors, event artwork, PPV badges and highlighted start times.",
-    "Use the reminder bell and Multi View + beside the cards on phone, tablet and Android TV."
+    "College football bowls appear even when neither team is ranked, including bowls outside the FBS.",
+    "Boxing and MMA show evenly framed main-event portraits when available. Wrestling specials display full event posters.",
+    "The splash screen uses ice blue and silver with a larger, high-contrast white GAME ON."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.285/Live-Sports-1.2.285.apk",
-  "sha256": "43f6f80453217fa0f0f2125674373c67edec703b1d1fd5204315a9575f256f15",
-  "bytes": 48558320
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.286/Live-Sports-1.2.286.apk",
+  "sha256": "e2dc0c2aefee40349868c6ec5cbeb717aaa29af3bc74dec23a9cbd469012946f",
+  "bytes": 50768094
 }
