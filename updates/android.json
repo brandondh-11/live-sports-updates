@@ -1,12 +1,11 @@
 {
-  "versionName": "1.2.292",
-  "versionCode": 295,
-  "build": "codex-local-v1.2.292-android",
+  "versionName": "1.2.293",
+  "versionCode": 296,
+  "build": "codex-local-v1.2.293-android",
   "notes": [
-    "Schedule sections now show just the centered logo on phones, tablets and TV. League names remain available to screen readers and search.",
-    "Game details, show titles and the Boxing and MMA labels above fight times are unchanged."
+    "Schedule logos line up with the LIVE badge or event time on the first card in each section. Alignment adjusts for phone, tablet and TV layouts."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.292/Live-Sports-1.2.292.apk",
-  "sha256": "10fcabdd56a0af1c1fa78da28b6389b2e494b68b34195009c4306af425358f03",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.293/Live-Sports-1.2.293.apk",
+  "sha256": "0fbd44be1a97452c17632bc2ce7cef89dd4f67bb1d0d38178a0449c5e98171a2",
   "bytes": 67458377
 }
