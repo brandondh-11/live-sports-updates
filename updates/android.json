@@ -1,13 +1,12 @@
 {
-  "versionName": "1.2.291",
-  "versionCode": 294,
-  "build": "codex-local-v1.2.291-android",
+  "versionName": "1.2.292",
+  "versionCode": 295,
+  "build": "codex-local-v1.2.292-android",
   "notes": [
-    "Boxing and MMA now have separate schedule headings with the correct sport logo. UFC events appear under MMA.",
-    "Fight cards show MMA or Boxing above the start time, including when fighter details are unavailable. UFC event numbers and PPV badges stay visible.",
-    "The phone and tablet launcher now opens the app through a new entry using the blue stadium icon. The Android TV banner is unchanged."
+    "Schedule sections now show just the centered logo on phones, tablets and TV. League names remain available to screen readers and search.",
+    "Game details, show titles and the Boxing and MMA labels above fight times are unchanged."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.291/Live-Sports-1.2.291.apk",
-  "sha256": "8a6a19da5e51ac9f7ebb37439f0dd5aeb89c0b5d9f540fc41874e03c25088373",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.292/Live-Sports-1.2.292.apk",
+  "sha256": "10fcabdd56a0af1c1fa78da28b6389b2e494b68b34195009c4306af425358f03",
   "bytes": 67458377
 }
