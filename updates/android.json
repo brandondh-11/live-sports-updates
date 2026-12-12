@@ -1,13 +1,13 @@
 {
-  "versionName": "1.2.289",
-  "versionCode": 292,
-  "build": "codex-local-v1.2.289-android",
+  "versionName": "1.2.290",
+  "versionCode": 293,
+  "build": "codex-local-v1.2.290-android",
   "notes": [
-    "The new Lights Up opening brings the stadium, blue and silver Live Sports wordmark and green GAME ON to phones, tablets, foldables and TV.",
-    "Launch artwork now matches the first frame. The app uses a dedicated video surface and selects a local clip based on screen size and decoder support.",
-    "The schedule loads behind the animation and appears once its first frame is ready."
+    "Larger league logos and section headings make the schedule easier to scan on phones, tablets and TV.",
+    "Show, fight and championship titles have more room to wrap alongside the clock and reminder controls.",
+    "The Android launcher now uses fresh standard, round and themed versions of the stadium icon, including tablet sizes."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.289/Live-Sports-1.2.289.apk",
-  "sha256": "2067e159c556acd02da2d745a38054cce839c160cca00b352ff7621a7a61a6d2",
-  "bytes": 67264656
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.290/Live-Sports-1.2.290.apk",
+  "sha256": "bb0836b490b8f91219801c65186efca7ce2484e2035022aad709f0a935e704d6",
+  "bytes": 67458377
 }
