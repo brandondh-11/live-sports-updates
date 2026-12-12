@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.276",
-  "versionCode": 279,
-  "build": "codex-local-v1.2.276-android",
+  "versionName": "1.2.277",
+  "versionCode": 280,
+  "build": "codex-local-v1.2.277-android",
   "notes": [
-    "MMA and boxing cards use the start date in your selected time zone. Expired fights no longer return as upcoming, and Today rolls over at midnight."
+    "The splash screen now reads GAME ON without a period. Gold playoff and championship cards show the final winning score in green."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.276/Live-Sports-1.2.276.apk",
-  "sha256": "a0e84a19bf91845c16ebdb7750f350dd43a502a57824ec1a3bf22df446bc7e6f",
-  "bytes": 57495529
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.277/Live-Sports-1.2.277.apk",
+  "sha256": "20c95993ccabbdd0a40176fce2e4e2717462b69b2d7fe96f5c7227ee29f8cc18",
+  "bytes": 57487337
 }
