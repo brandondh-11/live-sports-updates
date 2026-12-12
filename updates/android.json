@@ -1,11 +1,14 @@
 {
-  "versionName": "1.2.280",
-  "versionCode": 283,
-  "build": "codex-local-v1.2.280-android",
+  "versionName": "1.2.281",
+  "versionCode": 284,
+  "build": "codex-local-v1.2.281-android",
   "notes": [
-    "Today's games load together during the splash screen. The guide prioritizes today's scores, reuses recent listings and checks other dates in the background. Slow feeds can catch up without holding back other leagues."
+    "Today’s schedule can refresh in the background on unmetered networks. Live scores update in place with a brief highlight, football red-zone cues and support for overtime across midnight.",
+    "During full-screen TV playback, press Up or Down to switch games. Choose Equal tiles, Large left or Large top in Settings → Display. Press OK on a tile to enlarge it and Back to return.",
+    "Set automatic team reminders and game-delay alerts in Settings → Reminders. Check startup times on your device in Settings → About.",
+    "Improved player recovery and memory use, with device profiles for NVIDIA Shield, Google TV Streamer 4K, Pixel 10 Pro Fold, REDMAGIC Astra and Lenovo Legion Tab."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.280/Live-Sports-1.2.280.apk",
-  "sha256": "173cb5cc26669926401790111ea082c0fcf728818c65c63dacbf2b9989ca3b20",
-  "bytes": 57487337
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.281/Live-Sports-1.2.281.apk",
+  "sha256": "54978762e595d5e8b628802d6a5881db7ef8898078d564266c8568799d255880",
+  "bytes": 57512102
 }
