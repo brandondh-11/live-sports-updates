@@ -1,13 +1,13 @@
 {
-  "versionName": "1.2.273",
-  "versionCode": 276,
-  "build": "codex-local-v1.2.273-android",
+  "versionName": "1.2.274",
+  "versionCode": 277,
+  "build": "codex-local-v1.2.274-android",
   "notes": [
-    "Today opens with Shows. ESPN and NFL Network are first, with current program names when available.",
-    "The separate Channels tab is gone. Watch a show or add it to Multi View directly from the guide.",
-    "The guide can open while game schedules load. If a refresh fails, shows stay available and you can retry from the guide."
+    "The guide loads today\u2019s games during the splash and keeps cached schedules available on slow connections.",
+    "Live shows and games, upcoming events and finals now share one scrolling guide. Live cards are green and finished cards are blue. Gold cards highlight the winning score in green.",
+    "Multi View is now beside the dates. The same SmackDown episode is listed only once."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.273/Live-Sports-1.2.273.apk",
-  "sha256": "ca5388529f24dc30c48130c6563711e1d2bf9b4e2b24111711e061834f99bec0",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.274/Live-Sports-1.2.274.apk",
+  "sha256": "1bf36b493fb22ac91740b07b860dee5a11bc4ec568e237be9a3822269e22fa92",
   "bytes": 62292215
 }
