@@ -1,13 +1,13 @@
 {
-  "versionName": "1.2.287",
-  "versionCode": 290,
-  "build": "codex-local-v1.2.287-android",
+  "versionName": "1.2.288",
+  "versionCode": 291,
+  "build": "codex-local-v1.2.288-android",
   "notes": [
-    "New athlete silhouettes for college football, basketball, baseball, softball, boxing and MMA appear on the schedule and while streams load in single view and Multi View.",
-    "Fight cards show a boxing or MMA badge until each portrait is ready. A missing photo no longer hides the other fighter’s picture.",
-    "The animated splash screen now features solid green GAME ON lettering with a subtle outer glow and no background box."
+    "A new blue stadium and floodlights icon appears on the Android launcher.",
+    "Android TV and Google TV now show a wide Live Sports banner with a cyan border.",
+    "The app header now uses the blue and silver Live Sports wordmark on phones, tablets and TV."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.287/Live-Sports-1.2.287.apk",
-  "sha256": "c652c1acbbb0d3dc0e5702db63d87dfe3401003cdf47c9be60901dc12cf84231",
-  "bytes": 50919646
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.288/Live-Sports-1.2.288.apk",
+  "sha256": "b7e3274eae6c2463c1042a39488ae0c62888fc8754585c7408440cc0de7b7312",
+  "bytes": 50047198
 }
