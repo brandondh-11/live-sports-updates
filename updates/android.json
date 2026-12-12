@@ -1,13 +1,13 @@
 {
-  "versionName": "1.2.286",
-  "versionCode": 289,
-  "build": "codex-local-v1.2.286-android",
+  "versionName": "1.2.287",
+  "versionCode": 290,
+  "build": "codex-local-v1.2.287-android",
   "notes": [
-    "College football bowls appear even when neither team is ranked, including bowls outside the FBS.",
-    "Boxing and MMA show evenly framed main-event portraits when available. Wrestling specials display full event posters.",
-    "The splash screen uses ice blue and silver with a larger, high-contrast white GAME ON."
+    "New athlete silhouettes for college football, basketball, baseball, softball, boxing and MMA appear on the schedule and while streams load in single view and Multi View.",
+    "Fight cards show a boxing or MMA badge until each portrait is ready. A missing photo no longer hides the other fighter’s picture.",
+    "The animated splash screen now features solid green GAME ON lettering with a subtle outer glow and no background box."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.286/Live-Sports-1.2.286.apk",
-  "sha256": "e2dc0c2aefee40349868c6ec5cbeb717aaa29af3bc74dec23a9cbd469012946f",
-  "bytes": 50768094
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.287/Live-Sports-1.2.287.apk",
+  "sha256": "c652c1acbbb0d3dc0e5702db63d87dfe3401003cdf47c9be60901dc12cf84231",
+  "bytes": 50919646
 }
