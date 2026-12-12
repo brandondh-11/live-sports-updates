@@ -1,13 +1,13 @@
 {
-  "versionName": "1.2.288",
-  "versionCode": 291,
-  "build": "codex-local-v1.2.288-android",
+  "versionName": "1.2.289",
+  "versionCode": 292,
+  "build": "codex-local-v1.2.289-android",
   "notes": [
-    "A new blue stadium and floodlights icon appears on the Android launcher.",
-    "Android TV and Google TV now show a wide Live Sports banner with a cyan border.",
-    "The app header now uses the blue and silver Live Sports wordmark on phones, tablets and TV."
+    "The new Lights Up opening brings the stadium, blue and silver Live Sports wordmark and green GAME ON to phones, tablets, foldables and TV.",
+    "Launch artwork now matches the first frame. The app uses a dedicated video surface and selects a local clip based on screen size and decoder support.",
+    "The schedule loads behind the animation and appears once its first frame is ready."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.288/Live-Sports-1.2.288.apk",
-  "sha256": "b7e3274eae6c2463c1042a39488ae0c62888fc8754585c7408440cc0de7b7312",
-  "bytes": 50047198
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.289/Live-Sports-1.2.289.apk",
+  "sha256": "2067e159c556acd02da2d745a38054cce839c160cca00b352ff7621a7a61a6d2",
+  "bytes": 67264656
 }
