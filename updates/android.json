@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.279",
-  "versionCode": 282,
-  "build": "codex-local-v1.2.279-android",
+  "versionName": "1.2.280",
+  "versionCode": 283,
+  "build": "codex-local-v1.2.280-android",
   "notes": [
-    "The guide now lists each WWE SmackDown episode once, including after the show ends. Gold playoff and championship cards display the winning score in blue."
+    "Today's games load together during the splash screen. The guide prioritizes today's scores, reuses recent listings and checks other dates in the background. Slow feeds can catch up without holding back other leagues."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.279/Live-Sports-1.2.279.apk",
-  "sha256": "9c1873a7c1771b3def8702bd20f0f4920d285cd99a19e671a8369cdf8b9c032e",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.280/Live-Sports-1.2.280.apk",
+  "sha256": "173cb5cc26669926401790111ea082c0fcf728818c65c63dacbf2b9989ca3b20",
   "bytes": 57487337
 }
