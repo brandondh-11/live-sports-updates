@@ -1,14 +1,13 @@
 {
-  "versionName": "1.2.283",
-  "versionCode": 286,
-  "build": "codex-local-v1.2.283-android",
+  "versionName": "1.2.284",
+  "versionCode": 287,
+  "build": "codex-local-v1.2.284-android",
   "notes": [
-    "Multi View fills each tile without stretching the picture. Expand a game to see the full frame.",
-    "Use Down from Retry to reach Report a problem and Up to return. TV schedule badges have more room inside the focus outline.",
-    "Send report now shows progress and confirms the receipt number. Share can hand a private text file to LocalSend when installed.",
-    "Updated the animated splash with gold, silver and aqua lettering."
+    "Matchups now use Scoreboard’s team colors, bold team names, high-contrast scores and highlighted start times.",
+    "See both teams side by side on TV and tablets, or stacked on phones. The clock, possession, down and distance, rankings and records stay visible.",
+    "The reminder bell and Multi View + button stay in their own column beside each game."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.283/Live-Sports-1.2.283.apk",
-  "sha256": "639ad56398ef86ecefba88f0f58c1c8373c9e477efef9e60786b5981188c6daa",
-  "bytes": 48550128
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.284/Live-Sports-1.2.284.apk",
+  "sha256": "9c0542335b3eaded92c6a3359f8a8061e712a87233ed33244bc89815a2a19bcc",
+  "bytes": 48554224
 }
