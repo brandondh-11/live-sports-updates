@@ -1,13 +1,14 @@
 {
-  "versionName": "1.2.282",
-  "versionCode": 285,
-  "build": "codex-local-v1.2.282-android",
+  "versionName": "1.2.283",
+  "versionCode": 286,
+  "build": "codex-local-v1.2.283-android",
   "notes": [
-    "Settings has new icons, larger buttons and clearer selected states across all three themes.",
-    "Phone and tablet users can switch sections from one row in portrait. TV users get a dedicated sidebar with a distinct remote focus outline.",
-    "Updated the display options, reminder buttons, update actions and report controls. Your existing settings are preserved."
+    "Multi View fills each tile without stretching the picture. Expand a game to see the full frame.",
+    "Use Down from Retry to reach Report a problem and Up to return. TV schedule badges have more room inside the focus outline.",
+    "Send report now shows progress and confirms the receipt number. Share can hand a private text file to LocalSend when installed.",
+    "Updated the animated splash with gold, silver and aqua lettering."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.282/Live-Sports-1.2.282.apk",
-  "sha256": "5ddc91b013fa957f8cd1c95787cb555c802541d07805ce98ac8ce7d77e193ffa",
-  "bytes": 57516272
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.283/Live-Sports-1.2.283.apk",
+  "sha256": "639ad56398ef86ecefba88f0f58c1c8373c9e477efef9e60786b5981188c6daa",
+  "bytes": 48550128
 }
