@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.275",
-  "versionCode": 278,
-  "build": "codex-local-v1.2.275-android",
+  "versionName": "1.2.276",
+  "versionCode": 279,
+  "build": "codex-local-v1.2.276-android",
   "notes": [
-    "Restores the schedule, navigation, settings and playback behavior from 1.2.268, with the current stadium icon and animated splash on phones, tablets and TV."
+    "MMA and boxing cards use the start date in your selected time zone. Expired fights no longer return as upcoming, and Today rolls over at midnight."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.275/Live-Sports-1.2.275.apk",
-  "sha256": "23b240038f1bf171da706c0d750b0972fa929d329724c5a6dd3fff1bf1306136",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.276/Live-Sports-1.2.276.apk",
+  "sha256": "a0e84a19bf91845c16ebdb7750f350dd43a502a57824ec1a3bf22df446bc7e6f",
   "bytes": 57495529
 }
