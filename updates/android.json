@@ -1,13 +1,11 @@
 {
-  "versionName": "1.2.274",
-  "versionCode": 277,
-  "build": "codex-local-v1.2.274-android",
+  "versionName": "1.2.275",
+  "versionCode": 278,
+  "build": "codex-local-v1.2.275-android",
   "notes": [
-    "The guide loads today\u2019s games during the splash and keeps cached schedules available on slow connections.",
-    "Live shows and games, upcoming events and finals now share one scrolling guide. Live cards are green and finished cards are blue. Gold cards highlight the winning score in green.",
-    "Multi View is now beside the dates. The same SmackDown episode is listed only once."
+    "Restores the schedule, navigation, settings and playback behavior from 1.2.268, with the current stadium icon and animated splash on phones, tablets and TV."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.274/Live-Sports-1.2.274.apk",
-  "sha256": "1bf36b493fb22ac91740b07b860dee5a11bc4ec568e237be9a3822269e22fa92",
-  "bytes": 62292215
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.275/Live-Sports-1.2.275.apk",
+  "sha256": "23b240038f1bf171da706c0d750b0972fa929d329724c5a6dd3fff1bf1306136",
+  "bytes": 57495529
 }
