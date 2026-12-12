@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.277",
-  "versionCode": 280,
-  "build": "codex-local-v1.2.277-android",
+  "versionName": "1.2.278",
+  "versionCode": 281,
+  "build": "codex-local-v1.2.278-android",
   "notes": [
-    "The splash screen now reads GAME ON without a period. Gold playoff and championship cards show the final winning score in green."
+    "Finished shows now display \u201cShow Has Ended\u201d above the title. Completed games still display \u201cFinal\u201d."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.277/Live-Sports-1.2.277.apk",
-  "sha256": "20c95993ccabbdd0a40176fce2e4e2717462b69b2d7fe96f5c7227ee29f8cc18",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.278/Live-Sports-1.2.278.apk",
+  "sha256": "e586eba22d3a24a95c7e5f8c729a5091b6db2428c712f93f28a35e0f0f73d6f0",
   "bytes": 57487337
 }
