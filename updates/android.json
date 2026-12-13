@@ -1,13 +1,11 @@
 {
-  "versionName": "1.2.296",
-  "versionCode": 299,
-  "build": "codex-local-v1.2.296-android",
+  "versionName": "1.2.297",
+  "versionCode": 300,
+  "build": "codex-local-v1.2.297-android",
   "notes": [
-    "Faster schedule refreshes and Multi View selection. A slow league can finish loading after the opening animation.",
-    "Fixed incomplete team records, postponed games, halftime red-zone markers, stale offline warnings and Multi View retries.",
-    "Improved playback readiness and pause and resume handling."
+    "The selected date now has a deep ocean-blue background and brighter text. A slim cyan outline follows remote or keyboard focus."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.296/Live-Sports-1.2.296.apk",
-  "sha256": "53fa020a16c2d63097df0fe8b627e49df8d4b7aa28c5b92179fd6c7d13d0642d",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.297/Live-Sports-1.2.297.apk",
+  "sha256": "0cade5bc00241478bead1af53a8f654a6e6c91aceda3f6c9fba5367314b5f231",
   "bytes": 67462473
 }
