@@ -1,11 +1,13 @@
 {
-  "versionName": "1.2.295",
-  "versionCode": 298,
-  "build": "codex-local-v1.2.295-android",
+  "versionName": "1.2.296",
+  "versionCode": 299,
+  "build": "codex-local-v1.2.296-android",
   "notes": [
-    "Schedule rows reach both screen edges on phones, tablets and TVs. Live scores and game clocks now check the feed every five seconds by default."
+    "Faster schedule refreshes and Multi View selection. A slow league can finish loading after the opening animation.",
+    "Fixed incomplete team records, postponed games, halftime red-zone markers, stale offline warnings and Multi View retries.",
+    "Improved playback readiness and pause and resume handling."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.295/Live-Sports-1.2.295.apk",
-  "sha256": "18744cd6497e1b984f9a564c77124ebcbe4ebbc19713f3fe48d5c1585461b81c",
-  "bytes": 67458377
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.296/Live-Sports-1.2.296.apk",
+  "sha256": "53fa020a16c2d63097df0fe8b627e49df8d4b7aa28c5b92179fd6c7d13d0642d",
+  "bytes": 67462473
 }
