@@ -45,11 +45,10 @@ jobs:
           sdkmanager "platform-tools" "emulator" "$image" >/dev/null
           echo no | avdmanager create avd -n live -k "$image" --force
           adb start-server
-          runner=()
-          if [[ -e /dev/kvm && ! -w /dev/kvm ]]; then runner=(sudo -g "$(stat -c %G /dev/kvm)" env HOME="$HOME" ANDROID_HOME="$ANDROID_HOME"); fi
-          "${runner[@]}" "$ANDROID_HOME/emulator/emulator" -avd live -no-window -gpu swiftshader_indirect -no-snapshot -no-audio -no-boot-anim -memory 3072 > /tmp/emulator.log 2>&1 &
+          if [[ ! -w /dev/kvm ]]; then sudo setfacl -m "u:$(id -un):rw" /dev/kvm; fi
+          "$ANDROID_HOME/emulator/emulator" -avd live -no-window -gpu swiftshader_indirect -no-snapshot -no-audio -no-boot-anim -memory 3072 > /tmp/emulator.log 2>&1 &
           trap 'adb emu kill >/dev/null 2>&1 || true' EXIT
-          timeout 110 adb wait-for-device || { tail -30 /tmp/emulator.log; exit 1; }
+          timeout 65 adb wait-for-device || { tail -30 /tmp/emulator.log; exit 1; }
           timeout 180 bash -c 'until [[ "$(adb shell getprop sys.boot_completed | tr -d "\r")" == 1 ]]; do sleep 2;done'
           adb shell input keyevent 82
           adb install -r "$FILE"
@@ -60,7 +59,7 @@ jobs:
             adb shell am force-stop io.livesports.app
             adb shell am start -W -n io.livesports.app/.MainActivity
             sleep 9
-            adb shell pidof io.livesports.app
+            adb shell pidof io.livesports.app || { adb logcat -d -b crash | tail -25; exit 1; }
             adb shell input keyevent 20
             sleep 1
             adb shell pidof io.livesports.app
