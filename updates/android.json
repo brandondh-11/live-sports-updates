@@ -1,11 +1,13 @@
 {
-  "versionName": "1.2.310",
-  "versionCode": 313,
-  "build": "codex-local-v1.2.310-android",
+  "versionName": "1.2.311",
+  "versionCode": 314,
+  "build": "codex-local-v1.2.311-android",
   "notes": [
-    "New Live Sports header and retro TV Shows logo above the live channels."
+    "The header now shows the current time. Shows and league logos use the same size.",
+    "WWE and AEW PPVs stay on the schedule while watch links are pending.",
+    "TV opens on ESPN with a steadier schedule during startup."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.310/Live-Sports-1.2.310.apk",
-  "sha256": "d6fc811c340637eaab8693b99d98dea9922d7aab4d3d8125c0c8cfb5cec88487",
-  "bytes": 67675420
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.311/Live-Sports-1.2.311.apk",
+  "sha256": "8c4d3e7d4040d627a1f61f11004823e5b1b8d1626421eb531b8ab4597a4292f9",
+  "bytes": 67675423
 }
