@@ -1,12 +1,12 @@
 {
-  "versionName": "1.2.299",
-  "versionCode": 302,
-  "build": "codex-local-v1.2.299-android",
+  "versionName": "1.2.300",
+  "versionCode": 303,
+  "build": "codex-local-v1.2.300-android",
   "notes": [
-    "The Multi View + sits at the bottom right of show cards and matches the size of the + on game cards.",
-    "Refreshed the Android launcher entry for tablets and phones to pick up the blue stadium icon."
+    "Phone and tablet playback controls now have a centered play/pause button, 10-second skip icons and a separate menu. Unavailable skips are dimmed.",
+    "Tablets use the full-color stadium icon directly for regular and round launcher icons."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.299/Live-Sports-1.2.299.apk",
-  "sha256": "711769b5b77c49f65a2af48b5c7f49fd8e31df0a19240a47ae37bed7cfe60a42",
-  "bytes": 67652075
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.300/Live-Sports-1.2.300.apk",
+  "sha256": "916f6943aa3de9df7f28aa1505e55a8771bf0771654c0467a875521d69834f2d",
+  "bytes": 68062691
 }
