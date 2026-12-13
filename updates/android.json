@@ -1,12 +1,14 @@
 {
-  "versionName": "1.2.303",
-  "versionCode": 306,
-  "build": "codex-local-v1.2.303-android",
+  "versionName": "1.2.304",
+  "versionCode": 307,
+  "build": "codex-local-v1.2.304-android",
   "notes": [
-    "UFC and other MMA events go straight to the Starting Fights screen when a match is available. Back cancels a pending lookup.",
-    "The TV guide, channel cards and side buttons now follow your Screen-fit margins. Phone and tablet cards keep their full width."
+    "Boxing, shows and matchups open directly in the player when one stream is available.",
+    "Player startup shows just the logo and Show Starting, Game Starting or Fight Starting, including in Multi View.",
+    "Tablet cards, reminders and Multi View buttons stay inside the guide edges in both orientations.",
+    "Removed the three-dot player button. Press and hold Play or Pause for player options."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.303/Live-Sports-1.2.303.apk",
-  "sha256": "3d8e991ab012aab506d126b3c6ad7e723ef7d44f0c50ff95f16df43401162923",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.304/Live-Sports-1.2.304.apk",
+  "sha256": "8209eedd9de50fce82982cedbd4ded3681b5f81a2eecf4c7efc70e75ca3d6a82",
   "bytes": 67664363
 }
