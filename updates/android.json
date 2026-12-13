@@ -1,11 +1,13 @@
 {
-  "versionName": "1.2.313",
-  "versionCode": 316,
-  "build": "codex-local-v1.2.313-android",
+  "versionName": "1.2.314",
+  "versionCode": 317,
+  "build": "codex-local-v1.2.314-android",
   "notes": [
-    "The Shows logo is one-third smaller and centered above the live channels."
+    "New Kelly green Eagles vs. Dallas opening with the 1948 midfield eagle.",
+    "Removed the red-zone box and kept Multi View Play the same size as games are added.",
+    "The Multi View selection outline fades after three seconds and returns on interaction."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.313/Live-Sports-1.2.313.apk",
-  "sha256": "4e8520f04c182db257be85bfa25f16466c614a1cfbd98b24b4edd2093781b50f",
-  "bytes": 67675418
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.314/Live-Sports-1.2.314.apk",
+  "sha256": "8fadc41052de3209dc9e5f1ddc7ee8da0c7754c8d6308b0ebe42fd8bcc31de72",
+  "bytes": 72246536
 }
