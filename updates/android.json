@@ -1,12 +1,12 @@
 {
-  "versionName": "1.2.302",
-  "versionCode": 305,
-  "build": "codex-local-v1.2.302-android",
+  "versionName": "1.2.303",
+  "versionCode": 306,
+  "build": "codex-local-v1.2.303-android",
   "notes": [
-    "Tablets now use the same adaptive blue stadium icon as phones.",
-    "If your tablet still shows the old artwork, open Settings > About > Add Home screen icon to pin a fresh shortcut on supported launchers."
+    "UFC and other MMA events go straight to the Starting Fights screen when a match is available. Back cancels a pending lookup.",
+    "The TV guide, channel cards and side buttons now follow your Screen-fit margins. Phone and tablet cards keep their full width."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.302/Live-Sports-1.2.302.apk",
-  "sha256": "cacc64bfa0f87a7109a4ccb1e81ddfb3baf7ddc605ff1aee57e0f8b877972b3f",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.303/Live-Sports-1.2.303.apk",
+  "sha256": "3d8e991ab012aab506d126b3c6ad7e723ef7d44f0c50ff95f16df43401162923",
   "bytes": 67664363
 }
