@@ -1,12 +1,12 @@
 {
-  "versionName": "1.2.315",
-  "versionCode": 318,
-  "build": "codex-local-v1.2.315-android",
+  "versionName": "1.2.316",
+  "versionCode": 319,
+  "build": "codex-local-v1.2.316-android",
   "notes": [
-    "Stadium lights and the embroidered Live Sports patch now open the app.",
-    "New launcher icon and TV banner. The animation is sized for phones, foldables, tablets and 4K TVs."
+    "Multi View Play matches the + button size, sits at the bottom right and uses the selected Today gradient.",
+    "The Live Sports banner keeps its proportions as it slides onto the patch on phones and tablets."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.315/Live-Sports-1.2.315.apk",
-  "sha256": "fbad7038de0eabd5f28cf10d8381597489956169ac572437f0e3813b6816ca76",
-  "bytes": 79536367
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.316/Live-Sports-1.2.316.apk",
+  "sha256": "db8a1be6431288d2fc7a4e5e5c5af26908711073238c328ba111535e9c237309",
+  "bytes": 68708865
 }
