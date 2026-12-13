@@ -1,0 +1,69 @@
+name: Test Live Sports Android 1.2.317
+on:
+  push:
+    branches: ['distribution/android-1.2.317']
+    paths: ['.github/workflows/emulator-317.yml']
+permissions:
+  contents: read
+concurrency: distribute-android-317
+jobs:
+  publish:
+    if: github.repository == 'brandondh-11/live-sports-updates' && github.ref == 'refs/heads/distribution/android-1.2.317'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TARGET: brandondh-11/live-sports-updates
+      FILE: Live-Sports-1.2.317.apk
+    steps:
+      - name: Verify release eligibility and assemble signed installer
+        run: |
+          set -euo pipefail
+          gh api "repos/$TARGET/contents/updates/android.json?ref=main" --jq .content | base64 -d | jq -e '.versionCode==319 and .sha256=="db8a1be6431288d2fc7a4e5e5c5af26908711073238c328ba111535e9c237309"'
+          echo '{"versionName":"1.2.317","versionCode":320,"build":"codex-local-v1.2.317-android","notes":["The stadium patch now meets the turf. Tap left or right to seek, the center to play or pause, and the top or bottom for the menu.","Faster player startup, better recovery, and refreshed schedule search and watch links."],"livesportsApkUrl":"https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.317/Live-Sports-1.2.317.apk","sha256":"96f493ba1c9477e7ac0f5ead9499390bf7c752a695223f710284ef3a02b30d58","bytes":72261553}' | jq . > android.json
+          for sha in 525b4bbb7fb05d3a8e0949929c1d725a083cf65b 5529f4a7314a6d94fa673bdeff0a6e9b3a2c54a2 396dd97dea45e09333a18656aec82dac1c7ac040 b5df26e67b70e9bf93e6f35e05dade58386492a2 e93e65b6d8c2a38c863bba59ae55286055e2b5de 873897b2b2b08dd8157669963724c4653acd9e68 98bb081ed25a500127a7a1247ccc618fa52899d2 004048ac32fdd3721d5180deb9ebee156b993b06 b764a354b6053cdb0c0763304b26e7e81c5ee0eb 2864df3b72383a54c1db99c3ab694db627ca4482 99f9892f028f660fa6f1adb557715edb94cb459c 8b11c5337853155dd306e15d165ec5dbc97d6391 cbb375b629f7288c0c2e9341aa11c75419a0706f 4a3f4133d2e5b90e16213ebe60e15a24c62c8a35 5def75d7e0fc8fece5fc4edccbf1150845c2f673 954425d6fe1fcb38768af71e02c2156a3f13a076 ad44d3d822ae4e30c085ffc2b7fbe5ce7e60d327 8be10e937ed04def368afa42d2c00f207a4cce63 e7bbfcd7ab725c1448f8bf343c5d99a00215d43e 44918946f0b1d4daad1f1e4525d30f6add99d1d2 362a5bb2ad3e27101c31dd38ffd605ee4979b13e 790ef7a0fb595c6357345d5a79503582accfe6b0 0067c9c3a99c40eecd6db491e95bee9adf07e11c 2b6aeb29c718268934c7c22e2be353250025daa3 9f613eb50b6ea00e4bcea0ca6fe0b989c01de6e8 4047f318382327a80e36ec4042c5f2eaba96cbaf ef3ae3a5872e710cffe168b76061a0fa6aa87e83 3c2ba76181abc6ec5b3bd41906709a5884640766 dd8e6c2133bfebb1cc3d00c83e18114fafbe0471 df12d15266746f5e9246c6d8a06e1ed6446e8cc2 c032191512e3cd57993a9477a1ad258f282a6028 775de8e891c642441c01cd5b153b2248d8cba5c7 cf28c236240a06f4254dec20e8e8c42f639654ae 243553dd6fa78bd1ba3a03ab8d4a3e7f38f6f5d3 fefbb103c9756e4f4789d68941895d9fe8434997; do
+            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$TARGET/git/blobs/$sha" > part
+            test "$(git hash-object part)" = "$sha"
+            cat part >> "$FILE"
+          done
+          echo "96f493ba1c9477e7ac0f5ead9499390bf7c752a695223f710284ef3a02b30d58  $FILE" > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+          test "$(stat -c%s "$FILE")" = "72261553"
+          export PATH="$ANDROID_HOME/build-tools/35.0.0:$PATH"
+          apksigner verify --verbose --print-certs "$FILE" | tee verify.txt
+          grep -F 'certificate SHA-256 digest: 7fcffee694520b93ca6d04a1433b16276b0a5e67eec98e31093727addf7dd3ac' verify.txt
+          zipalign -c 4 "$FILE"
+          aapt dump badging "$FILE" > badging.txt
+          grep -F "package: name='io.livesports.app' versionCode='320' versionName='1.2.317'" badging.txt
+      - name: Launch the signed build and check app startup on Android
+        env:
+          GH_TOKEN: ''
+        run: |
+          set -euo pipefail
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          image="system-images;android-30;google_apis;x86_64"
+          sdkmanager "platform-tools" "emulator" "$image" >/dev/null
+          echo no | avdmanager create avd -n live -k "$image" --force
+          adb start-server
+          runner=()
+          if [[ -e /dev/kvm && ! -w /dev/kvm ]]; then runner=(sudo -g "$(stat -c %G /dev/kvm)" env HOME="$HOME" ANDROID_HOME="$ANDROID_HOME"); fi
+          "${runner[@]}" "$ANDROID_HOME/emulator/emulator" -avd live -no-window -gpu swiftshader_indirect -no-snapshot -no-audio -no-boot-anim -memory 3072 > /tmp/emulator.log 2>&1 &
+          trap 'adb emu kill >/dev/null 2>&1 || true' EXIT
+          timeout 110 adb wait-for-device || { tail -30 /tmp/emulator.log; exit 1; }
+          timeout 180 bash -c 'until [[ "$(adb shell getprop sys.boot_completed | tr -d "\r")" == 1 ]]; do sleep 2;done'
+          adb shell input keyevent 82
+          adb install -r "$FILE"
+          adb shell cmd package compile -m verify -f io.livesports.app
+          adb logcat -c
+          for size in 1080x2400 1600x2560 1920x1080; do
+            adb shell wm size "$size"
+            adb shell am force-stop io.livesports.app
+            adb shell am start -W -n io.livesports.app/.MainActivity
+            sleep 9
+            adb shell pidof io.livesports.app
+            adb shell input keyevent 20
+            sleep 1
+            adb shell pidof io.livesports.app
+          done
+          adb logcat -d -b crash > /tmp/crash.log
+          if grep -q 'Process: io.livesports.app' /tmp/crash.log; then grep -E 'Exception|Error:|VerifyError' /tmp/crash.log | cut -c1-190; exit 1;fi
