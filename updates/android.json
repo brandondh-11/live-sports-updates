@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.312",
-  "versionCode": 315,
-  "build": "codex-local-v1.2.312-android",
+  "versionName": "1.2.313",
+  "versionCode": 316,
+  "build": "codex-local-v1.2.313-android",
   "notes": [
-    "The Shows logo is larger and easier to read above ESPN and NFL Network."
+    "The Shows logo is one-third smaller and centered above the live channels."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.312/Live-Sports-1.2.312.apk",
-  "sha256": "52f82bc088fec60fd2dbac716ed41251371c68a5ef163c9fdcea4d4c81c4b055",
-  "bytes": 67675423
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.313/Live-Sports-1.2.313.apk",
+  "sha256": "4e8520f04c182db257be85bfa25f16466c614a1cfbd98b24b4edd2093781b50f",
+  "bytes": 67675418
 }
