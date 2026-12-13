@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.309",
-  "versionCode": 312,
-  "build": "codex-local-v1.2.309-android",
+  "versionName": "1.2.310",
+  "versionCode": 313,
+  "build": "codex-local-v1.2.310-android",
   "notes": [
-    "Match the Multi View box to the schedule cards on TV and tablets. Align Play with the + buttons."
+    "New Live Sports header and retro TV Shows logo above the live channels."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.309/Live-Sports-1.2.309.apk",
-  "sha256": "966d24b63441e11f6e86d8231f21a65c8f0dec89b7622d4a9ae014b66ab7cc8f",
-  "bytes": 67671329
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.310/Live-Sports-1.2.310.apk",
+  "sha256": "d6fc811c340637eaab8693b99d98dea9922d7aab4d3d8125c0c8cfb5cec88487",
+  "bytes": 67675420
 }
