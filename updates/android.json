@@ -1,12 +1,12 @@
 {
-  "versionName": "1.2.306",
-  "versionCode": 309,
-  "build": "codex-local-v1.2.306-android",
+  "versionName": "1.2.307",
+  "versionCode": 310,
+  "build": "codex-local-v1.2.307-android",
   "notes": [
-    "TV schedule rows now span the screen, with the reminder and Multi View buttons at the right edge.",
-    "Games, playoff matchups, channels, shows, fights and PPVs use the same card size. Fighter photos and event posters fit inside the row."
+    "Keep live scores refreshing while the rest of the week loads.",
+    "Keep Retry available after all players fail. Fit show, fight and matchup cards consistently on phones and tablets."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.306/Live-Sports-1.2.306.apk",
-  "sha256": "1e4f31701e13d0d7962883d52363a6d9ce64a3893f7ae45496649061f90149ba",
-  "bytes": 67667226
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.307/Live-Sports-1.2.307.apk",
+  "sha256": "f78ac1885c568d0a8b3da4bedd73ea8a6af58b50063be5772b875c0feef859e2",
+  "bytes": 67671332
 }
