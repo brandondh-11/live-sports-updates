@@ -1,12 +1,11 @@
 {
-  "versionName": "1.2.317",
-  "versionCode": 320,
-  "build": "codex-local-v1.2.317-android",
+  "versionName": "1.2.318",
+  "versionCode": 321,
+  "build": "codex-local-v1.2.318-android",
   "notes": [
-    "The stadium patch now meets the turf. Tap left or right to seek, the center to play or pause, and the top or bottom for the menu.",
-    "Faster player startup, better recovery, and refreshed schedule search and watch links."
+    "Sharper turf and straight yard lines on the phone, tablet and foldable splash screens. The patch keeps its shape and the 50 stays in view."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.317/Live-Sports-1.2.317.apk",
-  "sha256": "96f493ba1c9477e7ac0f5ead9499390bf7c752a695223f710284ef3a02b30d58",
-  "bytes": 72261553
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.318/Live-Sports-1.2.318.apk",
+  "sha256": "8402e5c93a87b605ed9c34a6f33cb26acbdb17a49821546392c24b792d156ce7",
+  "bytes": 76462383
 }
