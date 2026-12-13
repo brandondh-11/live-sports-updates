@@ -1,12 +1,13 @@
 {
-  "versionName": "1.2.300",
-  "versionCode": 303,
-  "build": "codex-local-v1.2.300-android",
+  "versionName": "1.2.301",
+  "versionCode": 304,
+  "build": "codex-local-v1.2.301-android",
   "notes": [
-    "Phone and tablet playback controls now have a centered play/pause button, 10-second skip icons and a separate menu. Unavailable skips are dimmed.",
-    "Tablets use the full-color stadium icon directly for regular and round launcher icons."
+    "Rewind and fast-forward sit on opposite sides of the video, with Play/Pause centered on phones and tablets.",
+    "The player menu, audio and source controls, game picker, retry and reporting screens now share the navy and cyan player design.",
+    "Improved playback startup when the video source or Play button arrives late. Empty players can recover sooner without restarting active downloads."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.300/Live-Sports-1.2.300.apk",
-  "sha256": "916f6943aa3de9df7f28aa1505e55a8771bf0771654c0467a875521d69834f2d",
-  "bytes": 68062691
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.301/Live-Sports-1.2.301.apk",
+  "sha256": "1b3778079a886f8e38706cb461ec3dae964e81aa2fb9c2277ba73b5360c3da77",
+  "bytes": 68066787
 }
