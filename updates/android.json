@@ -1,11 +1,12 @@
 {
-  "versionName": "1.2.298",
-  "versionCode": 301,
-  "build": "codex-local-v1.2.298-android",
+  "versionName": "1.2.299",
+  "versionCode": 302,
+  "build": "codex-local-v1.2.299-android",
   "notes": [
-    "The Multi View + button on shows stays the same size as on matchup cards, even when a title wraps. A single + sits in the center of its column."
+    "The Multi View + sits at the bottom right of show cards and matches the size of the + on game cards.",
+    "Refreshed the Android launcher entry for tablets and phones to pick up the blue stadium icon."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.298/Live-Sports-1.2.298.apk",
-  "sha256": "66ea1b9310624a7f30466240a6e0416f5b8f58e72df7b1911c1916d820b187ec",
-  "bytes": 67462473
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.299/Live-Sports-1.2.299.apk",
+  "sha256": "711769b5b77c49f65a2af48b5c7f49fd8e31df0a19240a47ae37bed7cfe60a42",
+  "bytes": 67652075
 }
