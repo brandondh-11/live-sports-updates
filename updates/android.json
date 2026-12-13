@@ -1,13 +1,12 @@
 {
-  "versionName": "1.2.305",
-  "versionCode": 308,
-  "build": "codex-local-v1.2.305-android",
+  "versionName": "1.2.306",
+  "versionCode": 309,
+  "build": "codex-local-v1.2.306-android",
   "notes": [
-    "Phone and tablet matchups sit closer to the edges with room for the focus border and side buttons.",
-    "ESPN and NFL Network use smaller program titles so current and upcoming shows fit in a regular matchup row.",
-    "Boxing and MMA recheck the event for newly posted players after a single server fails. An empty video can retry a Play control that became available late."
+    "TV schedule rows now span the screen, with the reminder and Multi View buttons at the right edge.",
+    "Games, playoff matchups, channels, shows, fights and PPVs use the same card size. Fighter photos and event posters fit inside the row."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.305/Live-Sports-1.2.305.apk",
-  "sha256": "7006e561783e79ee7cc454d9e6d8496e41ef5b78f54e9b0e7b7990fa02b060ba",
-  "bytes": 67664363
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.306/Live-Sports-1.2.306.apk",
+  "sha256": "1e4f31701e13d0d7962883d52363a6d9ce64a3893f7ae45496649061f90149ba",
+  "bytes": 67667226
 }
