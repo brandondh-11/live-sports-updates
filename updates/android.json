@@ -1,13 +1,12 @@
 {
-  "versionName": "1.2.314",
-  "versionCode": 317,
-  "build": "codex-local-v1.2.314-android",
+  "versionName": "1.2.315",
+  "versionCode": 318,
+  "build": "codex-local-v1.2.315-android",
   "notes": [
-    "New Kelly green Eagles vs. Dallas opening with the 1948 midfield eagle.",
-    "Removed the red-zone box and kept Multi View Play the same size as games are added.",
-    "The Multi View selection outline fades after three seconds and returns on interaction."
+    "Stadium lights and the embroidered Live Sports patch now open the app.",
+    "New launcher icon and TV banner. The animation is sized for phones, foldables, tablets and 4K TVs."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.314/Live-Sports-1.2.314.apk",
-  "sha256": "8fadc41052de3209dc9e5f1ddc7ee8da0c7754c8d6308b0ebe42fd8bcc31de72",
-  "bytes": 72246536
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.315/Live-Sports-1.2.315.apk",
+  "sha256": "fbad7038de0eabd5f28cf10d8381597489956169ac572437f0e3813b6816ca76",
+  "bytes": 79536367
 }
