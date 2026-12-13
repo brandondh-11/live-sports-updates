@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.318",
-  "versionCode": 321,
-  "build": "codex-local-v1.2.318-android",
+  "versionName": "1.2.319",
+  "versionCode": 322,
+  "build": "codex-local-v1.2.319-android",
   "notes": [
-    "Sharper turf and straight yard lines on the phone, tablet and foldable splash screens. The patch keeps its shape and the 50 stays in view."
+    "Phone and tablet launches now use the TV stadium, crowd, field and midfield markings."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.318/Live-Sports-1.2.318.apk",
-  "sha256": "8402e5c93a87b605ed9c34a6f33cb26acbdb17a49821546392c24b792d156ce7",
-  "bytes": 76462383
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.319/Live-Sports-1.2.319.apk",
+  "sha256": "baba05ccc81c98af93a3b925f0b195ff6f8fc2e32888b7e37e6c5e9aa4162ad6",
+  "bytes": 80100765
 }
