@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.319",
-  "versionCode": 322,
-  "build": "codex-local-v1.2.319-android",
+  "versionName": "1.2.320",
+  "versionCode": 323,
+  "build": "codex-local-v1.2.320-android",
   "notes": [
-    "Phone and tablet launches now use the TV stadium, crowd, field and midfield markings."
+    "New four-second Live Sports launch animation on phones, tablets and TV with individually lit stadium lamps and a stitched midfield patch."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.319/Live-Sports-1.2.319.apk",
-  "sha256": "baba05ccc81c98af93a3b925f0b195ff6f8fc2e32888b7e37e6c5e9aa4162ad6",
-  "bytes": 80100765
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.320/Live-Sports-1.2.320.apk",
+  "sha256": "e7ca4374748d8e421e017eb3c39d679e90b4d228e37dde72bd8317510b9bf05e",
+  "bytes": 72739305
 }
