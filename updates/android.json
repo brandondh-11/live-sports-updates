@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.320",
-  "versionCode": 323,
-  "build": "codex-local-v1.2.320-android",
+  "versionName": "1.2.321",
+  "versionCode": 324,
+  "build": "codex-local-v1.2.321-android",
   "notes": [
-    "New four-second Live Sports launch animation on phones, tablets and TV with individually lit stadium lamps and a stitched midfield patch."
+    "The Android splash screen hides the status and navigation bars until the animation ends."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.320/Live-Sports-1.2.320.apk",
-  "sha256": "e7ca4374748d8e421e017eb3c39d679e90b4d228e37dde72bd8317510b9bf05e",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.321/Live-Sports-1.2.321.apk",
+  "sha256": "bf8bbdd5bab12968981ff991dc4258c9c2011099cb4ae48c4ce64cd04d9de9bd",
   "bytes": 72739305
 }
