@@ -1,14 +1,13 @@
 {
-  "versionName": "1.2.323",
-  "versionCode": 326,
-  "build": "codex-local-v1.2.323-android",
+  "versionName": "1.2.324",
+  "versionCode": 327,
+  "build": "codex-local-v1.2.324-android",
   "notes": [
-    "Animated OLED launch screen for phones, foldables, tablets and 4K TVs. The home background stays static.",
-    "OLED Black and compact game cards are the new defaults. Manage league visibility in Settings under Leagues.",
-    "A compact Multi View selection row, a new calendar gradient and a Channels header with the existing artwork.",
-    "Swiping up no longer opens the player menu."
+    "New default OLED schedule with team-color gradients, vivid channel art and a cyan calendar selection.",
+    "Live leaders in blue, mint live clocks, gold start times and team colors in Multi View.",
+    "Stacked phone matchups and side-by-side cards for wider tablets and TVs, including 4K."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.323/Live-Sports-1.2.323.apk",
-  "sha256": "2d0d5c42644dfc9a2dfb87d52b13e66b0b4ce0aa2df368fd11cf60d231cad889",
-  "bytes": 65636841
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.324/Live-Sports-1.2.324.apk",
+  "sha256": "56920d76ac2988808db5d33a989eff56ed9f68fb36a1f0590ae6da9c27458124",
+  "bytes": 65645033
 }
