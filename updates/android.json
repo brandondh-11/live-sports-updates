@@ -1,12 +1,12 @@
 {
-  "versionName": "1.2.329",
-  "versionCode": 332,
-  "build": "codex-local-v1.2.329-android",
+  "versionName": "1.2.330",
+  "versionCode": 333,
+  "build": "codex-local-v1.2.330-android",
   "notes": [
-    "Press Up for team logos, scores and the game clock. Press Down to switch games or add games to Multi View with + and Play.",
-    "Updated player options, layout menu and seek indicators."
+    "Press Up for centered game time, football downs, baseball and softball counts, or show logos.",
+    "The quick guide now has two equal buttons, Play Multi and Cancel."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.329/Live-Sports-1.2.329.apk",
-  "sha256": "04fba98f0e8f22ead282d031d7e8fc6ff50e094b650341f1f0dfba0dab5bfbc1",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.330/Live-Sports-1.2.330.apk",
+  "sha256": "f0944769aa1c60f716b5e1f09985c012aa38f7f028ea21bd8b576482380e3d11",
   "bytes": 61766121
 }
