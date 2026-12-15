@@ -1,11 +1,14 @@
 {
-  "versionName": "1.2.321",
-  "versionCode": 324,
-  "build": "codex-local-v1.2.321-android",
+  "versionName": "1.2.322",
+  "versionCode": 325,
+  "build": "codex-local-v1.2.322-android",
   "notes": [
-    "The Android splash screen hides the status and navigation bars until the animation ends."
+    "Compact header, collapsible leagues, optional compact cards and OLED black in Settings.",
+    "Down opens the TV mini-guide. Change games with channel keys or a horizontal swipe.",
+    "Use Menu or swipe up for score and clock, individual restarts and Multi View layouts. Hold and drag to swap panes.",
+    "Faster TV navigation, live score highlights, schedule refresh, playback recovery and improved problem reports."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.321/Live-Sports-1.2.321.apk",
-  "sha256": "bf8bbdd5bab12968981ff991dc4258c9c2011099cb4ae48c4ce64cd04d9de9bd",
-  "bytes": 72739305
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.322/Live-Sports-1.2.322.apk",
+  "sha256": "6802bd9d7acf45f25583a4a8a2c34e720d56534d66745a421871d7ee3a3d6916",
+  "bytes": 72751593
 }
