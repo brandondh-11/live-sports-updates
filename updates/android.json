@@ -1,12 +1,13 @@
 {
-  "versionName": "1.2.325",
-  "versionCode": 328,
-  "build": "codex-local-v1.2.325-android",
+  "versionName": "1.2.326",
+  "versionCode": 329,
+  "build": "codex-local-v1.2.326-android",
   "notes": [
-    "League logos line up with the live clock or scheduled time, including on 4K TVs.",
-    "OLED black player loading screens, stream posters and Multi View backgrounds."
+    "Press Up during full-screen TV playback for scores and program progress. Press Down for the redesigned live schedule.",
+    "Centered phone league logos, aligned channel buttons, integrated event artwork and brighter settings.",
+    "Faster remote navigation and improved Multi View focus."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.325/Live-Sports-1.2.325.apk",
-  "sha256": "4ab74ce012ab8d411e59cb3a2288757ca4512a0b6e64be0abe187854b00ce11c",
-  "bytes": 65645033
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.326/Live-Sports-1.2.326.apk",
+  "sha256": "b1ea1b8ae63071a343bfa212ee6142afdfec6b50b85bc496c6ece03e80df0e94",
+  "bytes": 65653225
 }
