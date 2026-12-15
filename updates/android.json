@@ -1,12 +1,11 @@
 {
-  "versionName": "1.2.327",
-  "versionCode": 330,
-  "build": "codex-local-v1.2.327-android",
+  "versionName": "1.2.328",
+  "versionCode": 331,
+  "build": "codex-local-v1.2.328-android",
   "notes": [
-    "Matched league dividers and unified logo sizing across the guide.",
-    "Event artwork fades to black before the live clock. Routine score updates now run silently."
+    "New OLED black Live Sports icon with a cyan and white wordmark and a blue-to-red underline on phones, tablets and Android TV."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.327/Live-Sports-1.2.327.apk",
-  "sha256": "125a5bf3b77ae4c1c3ad99165fc7924212a4a54488cf8194fb8e021b84f97c37",
-  "bytes": 65653225
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.328/Live-Sports-1.2.328.apk",
+  "sha256": "3c7fcf5bcaaadfb443b685d83dc74ff2015f5321b9c22c4f3120a1f9efca2ed9",
+  "bytes": 61753833
 }
