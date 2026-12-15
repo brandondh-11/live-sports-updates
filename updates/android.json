@@ -1,13 +1,12 @@
 {
-  "versionName": "1.2.326",
-  "versionCode": 329,
-  "build": "codex-local-v1.2.326-android",
+  "versionName": "1.2.327",
+  "versionCode": 330,
+  "build": "codex-local-v1.2.327-android",
   "notes": [
-    "Press Up during full-screen TV playback for scores and program progress. Press Down for the redesigned live schedule.",
-    "Centered phone league logos, aligned channel buttons, integrated event artwork and brighter settings.",
-    "Faster remote navigation and improved Multi View focus."
+    "Matched league dividers and unified logo sizing across the guide.",
+    "Event artwork fades to black before the live clock. Routine score updates now run silently."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.326/Live-Sports-1.2.326.apk",
-  "sha256": "b1ea1b8ae63071a343bfa212ee6142afdfec6b50b85bc496c6ece03e80df0e94",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.327/Live-Sports-1.2.327.apk",
+  "sha256": "125a5bf3b77ae4c1c3ad99165fc7924212a4a54488cf8194fb8e021b84f97c37",
   "bytes": 65653225
 }
