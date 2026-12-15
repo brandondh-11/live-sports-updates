@@ -1,12 +1,11 @@
 {
-  "versionName": "1.2.331",
-  "versionCode": 334,
-  "build": "codex-local-v1.2.331-android",
+  "versionName": "1.2.332",
+  "versionCode": 335,
+  "build": "codex-local-v1.2.332-android",
   "notes": [
-    "Playoff and championship matchups now have gold cards in the schedule and player.",
-    "On phones, ESPN and NFL Network show only the current program."
+    "Playoff and championship titles now sit directly on the gold card background."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.331/Live-Sports-1.2.331.apk",
-  "sha256": "b3cd956d0c89f05d35762a42030b56113b60ddbfc8c11e2f0a476520f984849b",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.332/Live-Sports-1.2.332.apk",
+  "sha256": "23e2d8f088ce0c994f74b86e5092be635abd240d5439fccfff05ef91675e2391",
   "bytes": 61770217
 }
