@@ -1,11 +1,12 @@
 {
-  "versionName": "1.2.328",
-  "versionCode": 331,
-  "build": "codex-local-v1.2.328-android",
+  "versionName": "1.2.329",
+  "versionCode": 332,
+  "build": "codex-local-v1.2.329-android",
   "notes": [
-    "New OLED black Live Sports icon with a cyan and white wordmark and a blue-to-red underline on phones, tablets and Android TV."
+    "Press Up for team logos, scores and the game clock. Press Down to switch games or add games to Multi View with + and Play.",
+    "Updated player options, layout menu and seek indicators."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.328/Live-Sports-1.2.328.apk",
-  "sha256": "3c7fcf5bcaaadfb443b685d83dc74ff2015f5321b9c22c4f3120a1f9efca2ed9",
-  "bytes": 61753833
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.329/Live-Sports-1.2.329.apk",
+  "sha256": "04fba98f0e8f22ead282d031d7e8fc6ff50e094b650341f1f0dfba0dab5bfbc1",
+  "bytes": 61766121
 }
