@@ -1,12 +1,12 @@
 {
-  "versionName": "1.2.330",
-  "versionCode": 333,
-  "build": "codex-local-v1.2.330-android",
+  "versionName": "1.2.331",
+  "versionCode": 334,
+  "build": "codex-local-v1.2.331-android",
   "notes": [
-    "Press Up for centered game time, football downs, baseball and softball counts, or show logos.",
-    "The quick guide now has two equal buttons, Play Multi and Cancel."
+    "Playoff and championship matchups now have gold cards in the schedule and player.",
+    "On phones, ESPN and NFL Network show only the current program."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.330/Live-Sports-1.2.330.apk",
-  "sha256": "f0944769aa1c60f716b5e1f09985c012aa38f7f028ea21bd8b576482380e3d11",
-  "bytes": 61766121
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.331/Live-Sports-1.2.331.apk",
+  "sha256": "b3cd956d0c89f05d35762a42030b56113b60ddbfc8c11e2f0a476520f984849b",
+  "bytes": 61770217
 }
