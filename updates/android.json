@@ -1,11 +1,12 @@
 {
-  "versionName": "1.2.332",
-  "versionCode": 335,
-  "build": "codex-local-v1.2.332-android",
+  "versionName": "1.2.333",
+  "versionCode": 336,
+  "build": "codex-local-v1.2.333-android",
   "notes": [
-    "Playoff and championship titles now sit directly on the gold card background."
+    "TV focus moves instantly and the schedule stays at the top while opening.",
+    "Updated startup handling for newer Android TVs, including the Google TV Streamer."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.332/Live-Sports-1.2.332.apk",
-  "sha256": "23e2d8f088ce0c994f74b86e5092be635abd240d5439fccfff05ef91675e2391",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.333/Live-Sports-1.2.333.apk",
+  "sha256": "d8978a20aa66201d82f0bfb93ddffb24b7203c58352e945967be4eb43786132b",
   "bytes": 61770217
 }
