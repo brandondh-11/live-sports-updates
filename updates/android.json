@@ -1,12 +1,11 @@
 {
-  "versionName": "1.2.333",
-  "versionCode": 336,
-  "build": "codex-local-v1.2.333-android",
+  "versionName": "1.2.334",
+  "versionCode": 337,
+  "build": "codex-local-v1.2.334-android",
   "notes": [
-    "TV focus moves instantly and the schedule stays at the top while opening.",
-    "Updated startup handling for newer Android TVs, including the Google TV Streamer."
+    "TV prioritizes live scores at startup and keeps team names in place as scores refresh."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.333/Live-Sports-1.2.333.apk",
-  "sha256": "d8978a20aa66201d82f0bfb93ddffb24b7203c58352e945967be4eb43786132b",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.334/Live-Sports-1.2.334.apk",
+  "sha256": "79f9c59631bc4e527bba3a7b7e163c2a08d68da77bbdfa3b5c1e7e74cf4a2db1",
   "bytes": 61770217
 }
