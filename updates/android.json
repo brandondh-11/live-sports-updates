@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.337",
-  "versionCode": 340,
-  "build": "codex-local-v1.2.337-android",
+  "versionName": "1.2.338",
+  "versionCode": 341,
+  "build": "codex-local-v1.2.338-android",
   "notes": [
-    "Open completed fight and wrestling cards for results, compact gold cards and simplify the NFL Network logo."
+    "Faster guide refresh after scrolling, more stable channel listings, focus recovery and safer playback retries."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.337/Live-Sports-1.2.337.apk",
-  "sha256": "2f269ae9a60b2a2cda12a715c5c8a155966bf06563979e41982dc8e3f91edb35",
-  "bytes": 61778409
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.338/Live-Sports-1.2.338.apk",
+  "sha256": "c9e403c6170d61afe52a65543def6ccb3dca26690d3f99fca24ea852e4f37758",
+  "bytes": 61782505
 }
