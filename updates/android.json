@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.336",
-  "versionCode": 339,
-  "build": "codex-local-v1.2.336-android",
+  "versionName": "1.2.337",
+  "versionCode": 340,
+  "build": "codex-local-v1.2.337-android",
   "notes": [
-    "Keep TV focus on ESPN during startup and lower the centered playoff and championship titles slightly."
+    "Open completed fight and wrestling cards for results, compact gold cards and simplify the NFL Network logo."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.336/Live-Sports-1.2.336.apk",
-  "sha256": "cb7a07442a84c6e7c8e13a6811a1da2fb680a025d81795e4dade68094ac85fc4",
-  "bytes": 61770217
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.337/Live-Sports-1.2.337.apk",
+  "sha256": "2f269ae9a60b2a2cda12a715c5c8a155966bf06563979e41982dc8e3f91edb35",
+  "bytes": 61778409
 }
