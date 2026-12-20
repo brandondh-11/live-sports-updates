@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.342",
-  "versionCode": 345,
-  "build": "codex-local-v1.2.342-android",
+  "versionName": "1.2.343",
+  "versionCode": 346,
+  "build": "codex-local-v1.2.343-android",
   "notes": [
-    "See both full broadcasts side by side in two-game multiview. A multicolor speaker on OLED black identifies the selected audio above the picture, with the score below in two-game view on TV, tablet and phone."
+    "In two-game multiview the speaker follows the outside corner above the active video, including after swapping games."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.342/Live-Sports-1.2.342.apk",
-  "sha256": "01e08cbc34aaaf0d6bdb9be83ef4de61b97aee60ca43e8f1296485b5ca265964",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.343/Live-Sports-1.2.343.apk",
+  "sha256": "504e323a94d80db16972bf79a989f1e4be4b9cbbfcd189ed015c8b2d5dc39029",
   "bytes": 61790697
 }
