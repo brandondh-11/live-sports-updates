@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.347",
-  "versionCode": 350,
-  "build": "codex-local-v1.2.347-android",
+  "versionName": "1.2.348",
+  "versionCode": 351,
+  "build": "codex-local-v1.2.348-android",
   "notes": [
-    "OLED black Results popup with whole match cards on each page for TV, phone and tablet."
+    "Wrestling PPVs open the stream for 45 minutes past the scheduled end, then open Results with Watch for available streams."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.347/Live-Sports-1.2.347.apk",
-  "sha256": "8f3f4d09e9d30b9908b26e8d3866f776d780974a10935fa783ecdc0d16ca0263",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.348/Live-Sports-1.2.348.apk",
+  "sha256": "6c004f7ed5d6d9344139e9a3840037a8aadc094728950c320e24201b89e229f9",
   "bytes": 61790697
 }
