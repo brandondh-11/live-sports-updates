@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.344",
-  "versionCode": 347,
-  "build": "codex-local-v1.2.344-android",
+  "versionName": "1.2.345",
+  "versionCode": 348,
+  "build": "codex-local-v1.2.345-android",
   "notes": [
-    "Choose Pyramid, Quad, Spotlight or Double header in Multi View on TV, tablet and phone. Full broadcasts fit without cropping."
+    "Keep AEW pay-per-views playable when the main event runs past the scheduled end."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.344/Live-Sports-1.2.344.apk",
-  "sha256": "90c7f430c1e02684b094a8f49952b5ff5cdc2c0ddaf418ecc6987fc84903a9dc",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.345/Live-Sports-1.2.345.apk",
+  "sha256": "89598e600bea8e572519a4f9ce78fed0b96827113da2bcf0a2b26d74ccdebe07",
   "bytes": 61790697
 }
