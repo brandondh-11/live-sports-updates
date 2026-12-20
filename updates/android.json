@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.340",
-  "versionCode": 343,
-  "build": "codex-local-v1.2.340-android",
+  "versionName": "1.2.341",
+  "versionCode": 344,
+  "build": "codex-local-v1.2.341-android",
   "notes": [
-    "Restore the selected TV schedule and focus immediately after playback. Refresh scores in place and reduce schedule movement. Align the NFL divider with ESPN on TV."
+    "New bottom-center multiview score popup with team logos, leading score, game clock, football downs and pitch details on TV, tablet and phone."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.340/Live-Sports-1.2.340.apk",
-  "sha256": "2c6476f45d843153392a627d795dfae96a8f525ad5ca9bbec72921bfd88feee3",
-  "bytes": 61782505
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.341/Live-Sports-1.2.341.apk",
+  "sha256": "1cf472cb1e75b5f35198815b640b349e1435a31c1964ca617ed1093179d892af",
+  "bytes": 61786601
 }
