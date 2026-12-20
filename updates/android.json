@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.343",
-  "versionCode": 346,
-  "build": "codex-local-v1.2.343-android",
+  "versionName": "1.2.344",
+  "versionCode": 347,
+  "build": "codex-local-v1.2.344-android",
   "notes": [
-    "In two-game multiview the speaker follows the outside corner above the active video, including after swapping games."
+    "Choose Pyramid, Quad, Spotlight or Double header in Multi View on TV, tablet and phone. Full broadcasts fit without cropping."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.343/Live-Sports-1.2.343.apk",
-  "sha256": "504e323a94d80db16972bf79a989f1e4be4b9cbbfcd189ed015c8b2d5dc39029",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.344/Live-Sports-1.2.344.apk",
+  "sha256": "90c7f430c1e02684b094a8f49952b5ff5cdc2c0ddaf418ecc6987fc84903a9dc",
   "bytes": 61790697
 }
