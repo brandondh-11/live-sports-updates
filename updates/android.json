@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.339",
-  "versionCode": 342,
-  "build": "codex-local-v1.2.339-android",
+  "versionName": "1.2.340",
+  "versionCode": 343,
+  "build": "codex-local-v1.2.340-android",
   "notes": [
-    "Keep verified backup listings for premium events and recover from temporary missing playlists."
+    "Restore the selected TV schedule and focus immediately after playback. Refresh scores in place and reduce schedule movement. Align the NFL divider with ESPN on TV."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.339/Live-Sports-1.2.339.apk",
-  "sha256": "ec70650a5b3124720962caff8b060dcf3744ceedfae3164bbac05b99741580f1",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.340/Live-Sports-1.2.340.apk",
+  "sha256": "2c6476f45d843153392a627d795dfae96a8f525ad5ca9bbec72921bfd88feee3",
   "bytes": 61782505
 }
