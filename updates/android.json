@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.346",
-  "versionCode": 349,
-  "build": "codex-local-v1.2.346-android",
+  "versionName": "1.2.347",
+  "versionCode": 350,
+  "build": "codex-local-v1.2.347-android",
   "notes": [
-    "Watch available wrestling and combat streams from Results, including after midnight."
+    "OLED black Results popup with whole match cards on each page for TV, phone and tablet."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.346/Live-Sports-1.2.346.apk",
-  "sha256": "c62f67f7e2ffff7a0838a8672c6556a6c137d34b6c9ff01c404a271eb2764b82",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.347/Live-Sports-1.2.347.apk",
+  "sha256": "8f3f4d09e9d30b9908b26e8d3866f776d780974a10935fa783ecdc0d16ca0263",
   "bytes": 61790697
 }
