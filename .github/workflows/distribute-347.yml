@@ -1,0 +1,49 @@
+name: Distribute Live Sports Android 1.2.347
+on:
+  push:
+    branches: ['distribution/android-1.2.347']
+    paths: ['.github/workflows/distribute-347.yml']
+permissions:
+  contents: write
+concurrency: distribute-android-347
+jobs:
+  publish:
+    if: github.repository == 'brandondh-11/live-sports-updates' && github.ref == 'refs/heads/distribution/android-1.2.347'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TARGET: brandondh-11/live-sports-updates
+      FILE: Live-Sports-1.2.347.apk
+    steps:
+      - name: Verify release eligibility and assemble signed installer
+        run: |
+          set -euo pipefail
+          gh api "repos/$TARGET/contents/updates/android.json?ref=main" --jq .content | base64 -d | jq -e '.versionCode==349 and .sha256=="c62f67f7e2ffff7a0838a8672c6556a6c137d34b6c9ff01c404a271eb2764b82"'
+          echo '{"versionName":"1.2.347","versionCode":350,"build":"codex-local-v1.2.347-android","notes":["OLED black Results popup with whole match cards on each page for TV, phone and tablet."],"livesportsApkUrl":"https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.347/Live-Sports-1.2.347.apk","sha256":"8f3f4d09e9d30b9908b26e8d3866f776d780974a10935fa783ecdc0d16ca0263","bytes":61790697}' | jq . > android.json
+          for sha in 4db368d759f2745ebde42be2b280a47daed793e7 bc1b2a87df089cbe77c6384024304825950c69fd 9a0ec7049b094f0eaa8eef372fcb04d03b8eb3b3 72fac4e0272bac397333199ca5ec95b57c3719e3 9950f58e2a1964c3da8a4952f8d66e68bdcc81d3 44851bdaf48efc2876534f157079480d74d47dac 2b37493094a3aa7b874a8331025c8fa8ffbcdc59 6954a006ff97363cccd7ce23d2266d839e18de28 fb732fe33c02bf191ee3e113b11a6106e92da7fe 64def1e801fe3a6c6a6b2f115a030e5933e2e4b1 2d6ac392c04f238a911c3248afe56888509053f9 a80a82f63a33df33d2269155e3e832ce78501b08 f8aad82c5e8cf93102f54adc6f245e6cb84acca1 8634e849b25ba87d9b99422f285921467c467a30 14cb720c0d706cba62732f326dfd646058d2425f a0e700a1d7a5124fe4ea043ae6ea9de5bad56f38 2b6643b12fbe45e2071f3a05453aaee8f6646bac f1f26e325355925e35f7f03687d922409d044043 a86d0d46b83522ce27261cb965b62e710b38d33e 6707096279ed0d801d6c07db75662918bbf7bca4 7326d39c5317594e9b2dd2a5b5b212ad94b49821 7da83ba1c21ba6328e376be27189b7c33d5bc4de 183166866096b3302058c28a10d3198c2618d3d0 6d8e0ef9e20680e00b6b9fde8e9a0fddb65b5b3a ea062037b57dd2004e5596729180a87ae336eeda 14088791d93706e081c4e4cbd7834c4a5ba7124d 16284bae53eabed047312a3cfa39aa0253983544 c86f6c5c625830e208e504d842768b1410247e03 e329925c7aceb249e55eb77fa7bde7f34e000850; do
+            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$TARGET/git/blobs/$sha" > part
+            test "$(git hash-object part)" = "$sha"
+            cat part >> "$FILE"
+          done
+          echo "8f3f4d09e9d30b9908b26e8d3866f776d780974a10935fa783ecdc0d16ca0263  $FILE" > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+          test "$(stat -c%s "$FILE")" = "61790697"
+          export PATH="$ANDROID_HOME/build-tools/35.0.0:$PATH"
+          apksigner verify --verbose --print-certs "$FILE" | tee verify.txt
+          grep -F 'certificate SHA-256 digest: 7fcffee694520b93ca6d04a1433b16276b0a5e67eec98e31093727addf7dd3ac' verify.txt
+          zipalign -c 4 "$FILE"
+          aapt dump badging "$FILE" > badging.txt
+          grep -F "package: name='io.livesports.app' versionCode='350' versionName='1.2.347'" badging.txt
+      - name: Publish checked installer only, verify its anonymous download and enable updates
+        run: |
+          set -euo pipefail
+          current=$(gh api "repos/$TARGET/contents/updates/android.json?ref=main" --jq .sha)
+          gh api "repos/$TARGET/contents/updates/android.json?ref=main" --jq .content | base64 -d | jq -e '.versionCode==349'
+          test "$(jq -r .sha256 android.json)" = "8f3f4d09e9d30b9908b26e8d3866f776d780974a10935fa783ecdc0d16ca0263"
+          gh release create v1.2.347 --repo "$TARGET" --target main --draft --title 'Live Sports 1.2.347' --notes "$(jq -r '.notes[]' android.json)" "$FILE" SHA256SUMS.txt
+          gh release view v1.2.347 --repo "$TARGET" --json assets | jq -e --arg file "$FILE" --arg digest "sha256:$(jq -r .sha256 android.json)" '.assets|any(.name==$file and .digest==$digest)'
+          gh release edit v1.2.347 --repo "$TARGET" --draft=false --latest
+          curl -fsSL --retry 5 --retry-all-errors "$(jq -r .livesportsApkUrl android.json)" -o /tmp/installed.apk
+          cmp "$FILE" /tmp/installed.apk
+          gh api --method PUT "repos/$TARGET/contents/updates/android.json" -f branch=main -f message='Enable Live Sports 1.2.347 (350) for Android updates' -f sha="$current" -f content="$(base64 -w0 android.json)" --silent
