@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.349",
-  "versionCode": 352,
-  "build": "codex-local-v1.2.349-android",
+  "versionName": "1.2.350",
+  "versionCode": 353,
+  "build": "codex-local-v1.2.350-android",
   "notes": [
-    "Show AEW Dynamite on the schedule before a stream is posted, including December 23 Holiday Bash."
+    "Show overall team records below team names in the phone schedule."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.349/Live-Sports-1.2.349.apk",
-  "sha256": "8e70eb6026628a5c4dd65490243beeec32693eabc49a5c6f16ac37272ceefdb5",
-  "bytes": 61790697
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.350/Live-Sports-1.2.350.apk",
+  "sha256": "695e98cc19b91d6efeb8673c06b69c767d1b9af271585a8373d24252580d7daf",
+  "bytes": 61794793
 }
