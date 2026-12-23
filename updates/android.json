@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.350",
-  "versionCode": 353,
-  "build": "codex-local-v1.2.350-android",
+  "versionName": "1.2.351",
+  "versionCode": 354,
+  "build": "codex-local-v1.2.351-android",
   "notes": [
-    "Show overall team records below team names in the phone schedule."
+    "Show college ranks to the right of team names on phones, with overall records underneath."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.350/Live-Sports-1.2.350.apk",
-  "sha256": "695e98cc19b91d6efeb8673c06b69c767d1b9af271585a8373d24252580d7daf",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.351/Live-Sports-1.2.351.apk",
+  "sha256": "031c5eb25d2fa76cd237bda73bf215986c9c8516db46cdcb48468dd1f21b604a",
   "bytes": 61794793
 }
