@@ -1,12 +1,11 @@
 {
-  "versionName": "1.2.352",
-  "versionCode": 355,
-  "build": "codex-local-v1.2.352-android",
+  "versionName": "1.2.353",
+  "versionCode": 356,
+  "build": "codex-local-v1.2.353-android",
   "notes": [
-    "Keep listed boxing and MMA cards watchable through undercard overruns and uncertain end times.",
-    "Refresh the tablet player menu with OLED black, colorful accents and clearer controls."
+    "Show overall team records and college rankings beside team names in the TV schedule."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.352/Live-Sports-1.2.352.apk",
-  "sha256": "857b8ff3b9582ab68f3c9a017b3b53917472158e0510b19d0308aa44f588e7da",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.353/Live-Sports-1.2.353.apk",
+  "sha256": "591a7a189c38a230cad7818e926d87aa30f7ed869a5f550fd528ef7464ed24cc",
   "bytes": 61794793
 }
