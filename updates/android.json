@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.355",
-  "versionCode": 358,
-  "build": "codex-local-v1.2.355-android",
+  "versionName": "1.2.356",
+  "versionCode": 359,
+  "build": "codex-local-v1.2.356-android",
   "notes": [
-    "Tablet schedules show team records below the names and college ranks facing the center, with room for live and final scores."
+    "Show AEW Collision before a watch link is posted, including Holiday Bash on December 26."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.355/Live-Sports-1.2.355.apk",
-  "sha256": "975efc8ea6f0e3ad80193f66bb9ca3d5b55b0731e71d64e8a5aa35d221c52c56",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.356/Live-Sports-1.2.356.apk",
+  "sha256": "5550f1aafe8a65c5064924df3466b4e3ee98ca4c5e2f06983592049936aa0e2d",
   "bytes": 61794793
 }
