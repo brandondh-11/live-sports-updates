@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.353",
-  "versionCode": 356,
-  "build": "codex-local-v1.2.353-android",
+  "versionName": "1.2.354",
+  "versionCode": 357,
+  "build": "codex-local-v1.2.354-android",
   "notes": [
-    "Show overall team records and college rankings beside team names in the TV schedule."
+    "TV schedules now show records below team names and college ranks toward the center of each matchup."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.353/Live-Sports-1.2.353.apk",
-  "sha256": "591a7a189c38a230cad7818e926d87aa30f7ed869a5f550fd528ef7464ed24cc",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.354/Live-Sports-1.2.354.apk",
+  "sha256": "46a86c8f8fef3c30b0b8b6508f9ef23b81e8b1c3d071198022e3f0b707c5bec0",
   "bytes": 61794793
 }
