@@ -1,11 +1,13 @@
 {
-  "versionName": "1.2.357",
-  "versionCode": 360,
-  "build": "codex-local-v1.2.357-android",
+  "versionName": "1.2.358",
+  "versionCode": 361,
+  "build": "codex-local-v1.2.358-android",
   "notes": [
-    "Keep scheduled AEW and WWE shows, specials and PPVs visible before watch links arrive. Include WWE NXT in the WWE schedule."
+    "College ranking movement and an optional spoiler-free guide.",
+    "Cross-check missing schedules, stale scores and broken images.",
+    "Learn faster, more reliable sources on this device and recover stalled multiview boxes independently."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.357/Live-Sports-1.2.357.apk",
-  "sha256": "cc18d4e2ab3b0cca052816868f1252099701974bda9568f90e51a692ceafe453",
-  "bytes": 61794793
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.358/Live-Sports-1.2.358.apk",
+  "sha256": "8106bf74af05f5300f1b5601dc17c665855894be9d074e6a2dbfc8f44eb39527",
+  "bytes": 61807081
 }
