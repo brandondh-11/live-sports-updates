@@ -1,13 +1,13 @@
 {
-  "versionName": "1.2.358",
-  "versionCode": 361,
-  "build": "codex-local-v1.2.358-android",
+  "versionName": "1.2.359",
+  "versionCode": 362,
+  "build": "codex-local-v1.2.359-android",
   "notes": [
-    "College ranking movement and an optional spoiler-free guide.",
-    "Cross-check missing schedules, stale scores and broken images.",
-    "Learn faster, more reliable sources on this device and recover stalled multiview boxes independently."
+    "Keep schedules and scores current through delayed updates, midnight and network issues.",
+    "Recover from playback interruptions and handle pause, resume and source changes more reliably.",
+    "Improve TV focus, returning to a game and navigation through long schedules."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.358/Live-Sports-1.2.358.apk",
-  "sha256": "8106bf74af05f5300f1b5601dc17c665855894be9d074e6a2dbfc8f44eb39527",
-  "bytes": 61807081
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.359/Live-Sports-1.2.359.apk",
+  "sha256": "075495cad7a95d70adc1f71b1e05f8dcec9d7aad65ce97b04f683586b40d8caa",
+  "bytes": 61811177
 }
