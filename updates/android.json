@@ -1,14 +1,13 @@
 {
-  "versionName": "1.2.363",
-  "versionCode": 366,
-  "build": "codex-local-v1.2.363-android",
+  "versionName": "1.2.364",
+  "versionCode": 367,
+  "build": "codex-local-v1.2.364-android",
   "notes": [
-    "Tabletop keeps the full game above the fold. Taps never expand the video, and playback controls are centered below.",
-    "Tap team logos to switch games. Hold and drag to swap windows, choose an equal grid or a featured game, and find a live replacement after the final.",
-    "Customize stats by sport and return to the last page for each game. View win probability, player cards, leaders and the scoring timeline where available.",
-    "Team-colored scoring highlights, animated possession, automatic dashboard dimming and subtle OLED pixel shifts."
+    "Open Schedule below the fold. Double-tap a game to play it in the selected window above.",
+    "The video uses the largest space that keeps the complete picture visible. The score delay and customization pages have been removed.",
+    "The lower screen dims after 15 seconds without touch. Switch this off under Display in Settings."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.363/Live-Sports-1.2.363.apk",
-  "sha256": "ba2f62f0448b458ba1e280cb5d0c750ba92147e66fcfc6e60b921f490eff2ddc",
-  "bytes": 61856520
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.364/Live-Sports-1.2.364.apk",
+  "sha256": "e5c40bc8c451ed9003a2e49661bc36828200b072f53ff3573257a3cadfae79b9",
+  "bytes": 61868955
 }
