@@ -1,13 +1,12 @@
 {
-  "versionName": "1.2.364",
-  "versionCode": 367,
-  "build": "codex-local-v1.2.364-android",
+  "versionName": "1.2.365",
+  "versionCode": 368,
+  "build": "codex-local-v1.2.365-android",
   "notes": [
-    "Open Schedule below the fold. Double-tap a game to play it in the selected window above.",
-    "The video uses the largest space that keeps the complete picture visible. The score delay and customization pages have been removed.",
-    "The lower screen dims after 15 seconds without touch. Switch this off under Display in Settings."
+    "Swipe through eight tabletop cards for game action, last play, win probability, team stats, three sport-specific player categories and scoring.",
+    "Open Schedule below the fold with NFL Network first, ESPN next and game cards matching the main guide. Double-tap to switch, or use + for Multi View."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.364/Live-Sports-1.2.364.apk",
-  "sha256": "e5c40bc8c451ed9003a2e49661bc36828200b072f53ff3573257a3cadfae79b9",
-  "bytes": 61868955
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.365/Live-Sports-1.2.365.apk",
+  "sha256": "623f160caaadd38ba0976c417250f757b8061314bc387e4823ceb18d53b811c3",
+  "bytes": 61889874
 }
