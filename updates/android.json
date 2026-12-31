@@ -1,13 +1,13 @@
 {
-  "versionName": "1.2.368",
-  "versionCode": 371,
-  "build": "codex-local-v1.2.368-android",
+  "versionName": "1.2.369",
+  "versionCode": 372,
+  "build": "codex-local-v1.2.369-android",
   "notes": [
-    "Open player details or Schedule immediately after a swipe, even when Android drops the next click.",
-    "Live scores and stats now stay together during game changes. The guide handles delayed updates, offline reminders and schedule recovery more reliably.",
-    "Tabletop mode updates only changed schedule cards. Playback resumes after an interrupted start and resets cleanly when you switch sources."
+    "Open MMA, boxing and wrestling cards directly below the video in tabletop mode, including prelims and the final Super RIZIN.6 card.",
+    "See the current show, time remaining, next program and upcoming schedule on ESPN and NFL Network.",
+    "Switch streams from Schedule without losing show details. Listings refresh independently of video playback."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.368/Live-Sports-1.2.368.apk",
-  "sha256": "d8f373b9050be73df485e124d5f03ca1fc3be223723778e8b56830fbb20f800e",
-  "bytes": 61893970
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.369/Live-Sports-1.2.369.apk",
+  "sha256": "dfc3fc312f3eb6f085a575cbd68b70a96ef2938a12c7f01c8060fb22360a1adf",
+  "bytes": 61914589
 }
