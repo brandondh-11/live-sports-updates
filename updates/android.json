@@ -1,12 +1,12 @@
 {
-  "versionName": "1.2.365",
-  "versionCode": 368,
-  "build": "codex-local-v1.2.365-android",
+  "versionName": "1.2.366",
+  "versionCode": 369,
+  "build": "codex-local-v1.2.366-android",
   "notes": [
-    "Swipe through eight tabletop cards for game action, last play, win probability, team stats, three sport-specific player categories and scoring.",
-    "Open Schedule below the fold with NFL Network first, ESPN next and game cards matching the main guide. Double-tap to switch, or use + for Multi View."
+    "Tabletop video now uses the full area above the hinge, including space previously reserved for system bars. Embedded players resize again if the stream changes its layout.",
+    "The whole picture stays visible by default. To zoom a single game to the edges, enable Fill top screen under Display in Settings. Zoom can crop the edges of the broadcast."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.365/Live-Sports-1.2.365.apk",
-  "sha256": "623f160caaadd38ba0976c417250f757b8061314bc387e4823ceb18d53b811c3",
-  "bytes": 61889874
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.366/Live-Sports-1.2.366.apk",
+  "sha256": "a86f7c30e1794a7538bf62d1dc95dbbfb97ea45379acd8f30db8f3c5cbda92ba",
+  "bytes": 61889876
 }
