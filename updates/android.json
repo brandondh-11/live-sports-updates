@@ -1,12 +1,12 @@
 {
-  "versionName": "1.2.361",
-  "versionCode": 364,
-  "build": "codex-local-v1.2.361-android",
+  "versionName": "1.2.362",
+  "versionCode": 365,
+  "build": "codex-local-v1.2.362-android",
   "notes": [
-    "Single games and enlarged videos now fill the entire upper screen in tabletop mode without stretching.",
+    "Tabletop mode shows the entire broadcast without cropping, including the bottom scoreboard.",
     "Multiview keeps every full picture visible. Unfold to restore the normal player."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.361/Live-Sports-1.2.361.apk",
-  "sha256": "d897a656c9973ef439906038297e21e81cb55367f3749c949b8bb67c5d9f8d19",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.362/Live-Sports-1.2.362.apk",
+  "sha256": "edea03f021876351a21bcfb326c5776fda97e7fc4045bf1f9432d970a93ce70b",
   "bytes": 61835895
 }
