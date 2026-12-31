@@ -1,12 +1,13 @@
 {
-  "versionName": "1.2.367",
-  "versionCode": 370,
-  "build": "codex-local-v1.2.367-android",
+  "versionName": "1.2.368",
+  "versionCode": 371,
+  "build": "codex-local-v1.2.368-android",
   "notes": [
+    "Open player details or Schedule immediately after a swipe, even when Android drops the next click.",
     "Live scores and stats now stay together during game changes. The guide handles delayed updates, offline reminders and schedule recovery more reliably.",
     "Tabletop mode updates only changed schedule cards. Playback resumes after an interrupted start and resets cleanly when you switch sources."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.367/Live-Sports-1.2.367.apk",
-  "sha256": "9822c98300ed09b53884493adc9aac214ea1eb8a77ea0fbd13d384fc98c80d9a",
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.368/Live-Sports-1.2.368.apk",
+  "sha256": "d8f373b9050be73df485e124d5f03ca1fc3be223723778e8b56830fbb20f800e",
   "bytes": 61893970
 }
