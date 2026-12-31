@@ -1,13 +1,13 @@
 {
-  "versionName": "1.2.369",
-  "versionCode": 372,
-  "build": "codex-local-v1.2.369-android",
+  "versionName": "1.2.370",
+  "versionCode": 373,
+  "build": "codex-local-v1.2.370-android",
   "notes": [
-    "Open MMA, boxing and wrestling cards directly below the video in tabletop mode, including prelims and the final Super RIZIN.6 card.",
-    "See the current show, time remaining, next program and upcoming schedule on ESPN and NFL Network.",
-    "Switch streams from Schedule without losing show details. Listings refresh independently of video playback."
+    "Tabletop MMA, boxing and wrestling cards now show winners, finishes, championship belts and title changes when reported.",
+    "Follow the highlighted live match and see results refresh automatically, with separate Up next and Live now labels.",
+    "Improved ESPN startup when switching channels, with an in-player Play option and separate diagnostics for each channel."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.369/Live-Sports-1.2.369.apk",
-  "sha256": "dfc3fc312f3eb6f085a575cbd68b70a96ef2938a12c7f01c8060fb22360a1adf",
-  "bytes": 61914589
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.370/Live-Sports-1.2.370.apk",
+  "sha256": "d950bf2ada247dd7d00661b33302804bb97d0339405672a0cf5f939f34dd7dbd",
+  "bytes": 61935272
 }
