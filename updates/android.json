@@ -1,13 +1,13 @@
 {
-  "versionName": "1.2.359",
-  "versionCode": 362,
-  "build": "codex-local-v1.2.359-android",
+  "versionName": "1.2.360",
+  "versionCode": 363,
+  "build": "codex-local-v1.2.360-android",
   "notes": [
-    "Keep schedules and scores current through delayed updates, midnight and network issues.",
-    "Recover from playback interruptions and handle pause, resume and source changes more reliably.",
-    "Improve TV focus, returning to a game and navigation through long schedules."
+    "Bend your phone horizontally to place video above the fold and sport-specific game details below.",
+    "In multiview, every video keeps its proportions and the stats follow the focused game.",
+    "Swipe through live stats and recent plays, or delay the scoreboard to match your stream."
   ],
-  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.359/Live-Sports-1.2.359.apk",
-  "sha256": "075495cad7a95d70adc1f71b1e05f8dcec9d7aad65ce97b04f683586b40d8caa",
-  "bytes": 61811177
+  "livesportsApkUrl": "https://github.com/brandondh-11/live-sports-updates/releases/download/v1.2.360/Live-Sports-1.2.360.apk",
+  "sha256": "0be902bf8355307d46a332bdcd0a9b96a600fb45022ad7c07d2306ef209c4055",
+  "bytes": 61835895
 }
